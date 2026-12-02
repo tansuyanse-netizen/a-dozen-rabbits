@@ -1,102 +1,502 @@
 [
-  {"category": "writing", "title": "A love letter to a stranger city", "description": "Write a love letter to a city you've never visited. Describe the café you'd go to first, the street you'd get lost on and what the rain smells like there."},
-  {"category": "writing", "title": "The lost property office", "description": "Invent ten objects waiting in a lost property office. Give each one a single sentence explaining who left it behind and why they haven't come back."},
-  {"category": "writing", "title": "Overheard openings", "description": "Write down three half-sentences you overhear this week. Use the strangest one as the first line of a very short story."},
-  {"category": "writing", "title": "A recipe for a feeling", "description": "Write a recipe for an emotion: 'Homesickness', 'Sunday evening' or 'The day before a holiday'. Include ingredients, method and serving suggestions."},
-  {"category": "writing", "title": "Letters from your houseplant", "description": "Write a week of diary entries from the point of view of a houseplant that is quietly judging everything you do."},
-  {"category": "writing", "title": "The map of a small kingdom", "description": "Draw a rough map of an imaginary kingdom no bigger than a village. Then write the legend behind one place name on it."},
-  {"category": "writing", "title": "Your weather report", "description": "Describe your current mood as a shipping forecast. 'Thoughts: variable, becoming calm later. Visibility: good, occasionally poor.'"},
-  {"category": "writing", "title": "Postcards from the future", "description": "Write three postcards from yourself ten years from now, each sent from somewhere different. Keep each one under fifty words."},
-  {"category": "writing", "title": "A poem of found titles", "description": "Stack books from your shelf so their spines read as a short poem. Photograph it, then write the poem out and add one line of your own."},
-  {"category": "writing", "title": "The last shop on the street", "description": "Imagine a shop that sells something that doesn't exist yet, like bottled silence or second-hand dreams. Write the shopkeeper's opening speech."},
-  {"category": "writing", "title": "An index for your life", "description": "Write the index page from an imaginary autobiography. 'Bicycles, falling off, 12, 47, 203. Cheese, unexpected love of, 88.'"},
-  {"category": "build", "title": "A dream-based book finder", "description": "Build a small website that recommends books based on a dream you describe. Match moods and images in the dream to themes in novels."},
-  {"category": "build", "title": "A window for the sky", "description": "Build a page that shows only the colour of the sky right now in a city of your choosing, updated every hour from a weather API."},
-  {"category": "build", "title": "A doorbell that plays a tune", "description": "Make a doorbell that plays a different short melody for each day of the week, using a cheap microcontroller and a buzzer."},
-  {"category": "build", "title": "The slowest social network", "description": "Prototype a messaging app where every message takes exactly one day to arrive, like a letter. Notice how it changes what people write."},
-  {"category": "build", "title": "A plant that tweets when thirsty", "description": "Wire a soil moisture sensor to a houseplant so it sends you a polite message in its own voice when it needs watering."},
-  {"category": "build", "title": "A browser tab of birdsong", "description": "Make a new-tab page that plays a short recording of a bird that's common in your area this month, with its name and a sketch."},
-  {"category": "build", "title": "Your neighbourhood's sound map", "description": "Record ten sounds around your street and build a clickable map where each pin plays the sound recorded there."},
-  {"category": "build", "title": "A one-button diary", "description": "Build a tiny app with one button: press it once a day to record how the day felt on a scale of colours. After a year you'll have a painting."},
-  {"category": "build", "title": "A cardboard pinball machine", "description": "Build a working pinball table from a cardboard box, rubber bands, marbles and lollipop sticks. Add one ridiculous obstacle."},
-  {"category": "build", "title": "Fridge poetry for the web", "description": "Make a web page of draggable magnetic words that anyone can rearrange, where the arrangement is shared by everyone who visits."},
-  {"category": "build", "title": "A lamp that follows sunrise", "description": "Build a bedside lamp that slowly brightens at the time the sun is rising in a faraway place you'd like to visit."},
-  {"category": "make", "title": "Three-colour window view", "description": "Paint the view from your window using only three colours. Mix everything you need from those three and nothing else."},
-  {"category": "make", "title": "A photo walk in one colour", "description": "Take a walk and photograph only things that are yellow. Arrange the best nine into a grid and see what story your street tells."},
-  {"category": "make", "title": "Sounds of your kitchen", "description": "Record the sounds of your kitchen — a kettle, a drawer, a spoon on a cup — and loop them into a one-minute piece of music."},
-  {"category": "make", "title": "A zine about one ordinary object", "description": "Fold a single sheet of paper into an eight-page zine dedicated entirely to one everyday object, like a teaspoon or a bus ticket."},
-  {"category": "make", "title": "Shadow puppets on the wall", "description": "Cut shadow puppet characters from cereal-box card and perform a two-minute story using a torch and a blank wall."},
-  {"category": "make", "title": "A tiny museum on a shelf", "description": "Curate a museum of five objects from your home. Write a small label for each one, with a title, date and a made-up provenance."},
-  {"category": "make", "title": "Blind contour portraits", "description": "Draw a friend's face without looking at the paper or lifting your pen. Make five and frame the funniest one."},
-  {"category": "make", "title": "A soundtrack for your commute", "description": "Compose or compile a playlist that fits each part of your daily journey exactly, timed to the minute, and listen to it tomorrow."},
-  {"category": "make", "title": "Leaf prints and mushroom spores", "description": "Collect fallen leaves and press them in paint to make prints. Try a mushroom cap face-down on paper overnight for a spore print."},
-  {"category": "make", "title": "A quilt square from old clothes", "description": "Cut squares from clothes you no longer wear and stitch them into a single patchwork square that tells a story about a year of your life."},
-  {"category": "make", "title": "Stop-motion on a windowsill", "description": "Make a twenty-second stop-motion film starring objects on your windowsill. Let the light change naturally across the shots."},
-  {"category": "together", "title": "Books that remind you of each other", "description": "Visit a bookshop together and each secretly choose a book that reminds you of the other person. Swap them over coffee."},
-  {"category": "together", "title": "A tasting menu at home", "description": "Each cook three tiny courses for the other using only ingredients from a single colour family. Write a menu card for each course."},
-  {"category": "together", "title": "Strangers' playlist swap", "description": "Make each other a playlist of ten songs, one from every year you've known each other, with a note explaining each choice."},
-  {"category": "together", "title": "The mapless walk", "description": "Go for a walk where you take turns choosing left or right at every junction. Stop at the first place that serves something warm."},
-  {"category": "together", "title": "Paint each other badly", "description": "Sit opposite each other and paint portraits in ten minutes flat. No apologies allowed. Hang them somewhere you'll both see."},
-  {"category": "together", "title": "A time capsule for next year", "description": "Each write five predictions and one secret wish, seal them in a jar and agree a date exactly one year from now to open it."},
-  {"category": "together", "title": "An evening of tiny talks", "description": "Each prepare a five-minute talk about something you're unusually interested in. Bring props. Applause is compulsory."},
-  {"category": "together", "title": "Dinner from a random cookbook page", "description": "Open a cookbook at a random page and cook whatever is there together, even if it's a sauce. Especially if it's a sauce."},
-  {"category": "together", "title": "Build a blanket fort cinema", "description": "Build a fort out of blankets and chairs, make paper tickets and popcorn and screen a film neither of you has seen."},
-  {"category": "together", "title": "A walking tour of your past", "description": "Show someone three places from your childhood or early life, and tell them one true story at each stop."},
-  {"category": "together", "title": "Letters you open later", "description": "Write each other letters to be opened on a specific bad day: 'Open when you're stuck in traffic' or 'Open when it's raining'."},
-  {"category": "adventures", "title": "A train to somewhere new", "description": "Take a train to a town you've never visited and spend the day finding its loveliest café. Order whatever the regulars have."},
-  {"category": "adventures", "title": "The last stop on the bus", "description": "Ride a local bus to the end of its route. Walk around for an hour and bring back one small souvenir."},
-  {"category": "adventures", "title": "Breakfast at sunrise", "description": "Pack a flask and something to eat and watch the sunrise from the highest point you can walk to in your area."},
-  {"category": "adventures", "title": "A solo museum date", "description": "Visit a museum alone and spend the whole visit with just three objects. Sketch one of them, even badly."},
-  {"category": "adventures", "title": "Follow the river", "description": "Find the nearest stream or river and follow it on foot for as long as you can. Notice where it goes when it disappears."},
-  {"category": "adventures", "title": "A day without a phone map", "description": "Explore a new neighbourhood using only a paper map or directions from people you meet. Ask at least one person for a recommendation."},
-  {"category": "adventures", "title": "Night walk for the stars", "description": "Find the darkest place within an hour of home on a clear night and see how many constellations you can recognise."},
-  {"category": "adventures", "title": "A tourist in your own town", "description": "Spend a day doing everything a visitor would in your town: the walking tour, the gift shop, the famous cake."},
-  {"category": "adventures", "title": "The alphabet café crawl", "description": "Visit cafés whose names start with A, B and C, in that order, in a single afternoon. Rate each one on its spoons."},
-  {"category": "adventures", "title": "Swim somewhere wild", "description": "Find a safe lake, sea pool or lido you've never swum in and go for a dip, whatever the weather. Bring a flask of tea for afterwards."},
-  {"category": "adventures", "title": "A pilgrimage to a favourite book", "description": "Visit a real place mentioned in a book you love. Read the relevant passage when you get there."},
-  {"category": "everyday-magic", "title": "Your imaginary home café", "description": "Create a seasonal menu for your imaginary home café. Give it a name, opening hours and a speciality drink, then serve it to someone."},
-  {"category": "everyday-magic", "title": "A first-frost ritual", "description": "Invent a small ritual for the first frost of the year, like a particular breakfast, a walk, or lighting a specific candle."},
-  {"category": "everyday-magic", "title": "The good-things jar", "description": "Each evening write one small good thing on a scrap of paper and drop it in a jar. Read them all on the last day of the year."},
-  {"category": "everyday-magic", "title": "Rename your rooms", "description": "Give every room in your home a grand name. The hallway is now 'The Great Corridor'. Use the names for a week."},
-  {"category": "everyday-magic", "title": "A soundtrack for chores", "description": "Pick a dramatic film score and do the washing-up to it, as if it's the most important scene of the film."},
-  {"category": "everyday-magic", "title": "Moon-phase dinners", "description": "Cook something round on each full moon and something crescent-shaped on each new moon for a season."},
-  {"category": "everyday-magic", "title": "A seasonal shelf", "description": "Keep one small shelf that changes with the seasons: conkers, pressed flowers, a pebble from a summer beach."},
-  {"category": "everyday-magic", "title": "Tea for a character", "description": "Brew a pot of tea for a fictional character. Choose the cup, the biscuits and the chair they'd sit in."},
-  {"category": "everyday-magic", "title": "The slow Saturday morning", "description": "Spend one Saturday morning doing everything at half speed: walking, eating, reading. No clocks until noon."},
-  {"category": "everyday-magic", "title": "Letters to your future self", "description": "Write a letter to yourself on the first day of each month. Seal it and open it on the same day next year."},
-  {"category": "everyday-magic", "title": "A new way home", "description": "Take a different route home every day for a week. Note one thing you've never noticed before on each route."},
-  {"category": "curiosity", "title": "Five trees on your street", "description": "Learn the names of five trees on your street. Find out how old they might be and what grew there before them."},
-  {"category": "curiosity", "title": "Where your street name came from", "description": "Research the history of your street's name. Who or what was it named after, and what was there a hundred years ago?"},
-  {"category": "curiosity", "title": "The life of a word", "description": "Pick an everyday word like 'muscle' or 'salary' and trace its etymology back as far as it goes. Share the strangest step."},
-  {"category": "curiosity", "title": "Identify ten birdsongs", "description": "Learn to recognise the songs of ten birds near you. Start with the one that wakes you up in the morning."},
-  {"category": "curiosity", "title": "How bread rises", "description": "Bake two loaves side by side, one with yeast and one without, and find out what actually happens inside the dough."},
-  {"category": "curiosity", "title": "Read a map from 1900", "description": "Find an old map of your area online and compare it with today's. What's vanished, and what's surprisingly still there?"},
-  {"category": "curiosity", "title": "Learn a card trick", "description": "Learn one card trick well enough to fool someone who's watching closely. Then find out who invented it."},
-  {"category": "curiosity", "title": "The physics of a perfect skim", "description": "Find out what makes a stone skip on water, then test your theory at the nearest pond. Record your best number of bounces."},
-  {"category": "curiosity", "title": "Cloud spotting", "description": "Learn the names of ten types of cloud and keep a week-long cloud diary with a sketch and a name for each day's sky."},
-  {"category": "curiosity", "title": "Your family recipes' origins", "description": "Pick a dish your family makes and trace where it came from. Ask the oldest relative you can how they first learned it."},
-  {"category": "curiosity", "title": "Learn to read sheet music", "description": "Spend twenty minutes a day for two weeks learning to read music, then pick out a simple tune you love on any instrument."},
-  {"category": "curiosity", "title": "Who lived here before", "description": "Find out who lived in your home or building fifty years ago using old census records or local archives. Imagine one ordinary day of theirs."},
-  {"category": "what-if", "title": "Libraries for experiences", "description": "What if libraries lent out experiences instead of books? Make a catalogue of ten experiences you'd borrow and their due dates."},
-  {"category": "what-if", "title": "A day without straight lines", "description": "What if a city had no straight lines at all? Sketch a street from that city and describe how people would give directions."},
-  {"category": "what-if", "title": "If animals voted", "description": "What if the animals in your local park held an election? Write the manifestos of the three leading candidates."},
-  {"category": "what-if", "title": "The museum of today", "description": "What if a museum in the year 2300 displayed one object from your home? Which would it be, and what would the label get wrong?"},
-  {"category": "what-if", "title": "Weather you could order", "description": "What if you could order the weather for one day a year? Plan your perfect day hour by hour, cloud by cloud."},
-  {"category": "what-if", "title": "Colours with sounds", "description": "What if every colour made a sound? Describe the noise of your wardrobe, your kitchen and a sunset."},
-  {"category": "what-if", "title": "Everyone's job swapped for a day", "description": "What if everyone in your town swapped jobs for a day by drawing names from a hat? Write the news report the morning after."},
-  {"category": "what-if", "title": "A world with one more season", "description": "What if there were a fifth season between autumn and winter? Name it, give it a festival and decide what grows."},
-  {"category": "what-if", "title": "Memories as currency", "description": "What if you paid for things with small memories instead of money? Decide which memories you'd spend and which you'd never sell."},
-  {"category": "what-if", "title": "If houses could move", "description": "What if houses could slowly walk to a new spot once a year? Where would yours go, and who would be its new neighbours?"},
-  {"category": "what-if", "title": "Night shift for the sun", "description": "What if the sun took a night off once a month? Design the festival people would hold on the dark day."},
-  {"category": "kindness", "title": "A postcard out of the blue", "description": "Send a handwritten postcard to someone who wouldn't expect one. Tell them one specific thing you've always liked about them."},
-  {"category": "kindness", "title": "Leave a book with a note", "description": "Leave a book you loved on a park bench or in a café, with a note inside explaining why you hope the next person enjoys it."},
-  {"category": "kindness", "title": "Thank a stranger properly", "description": "Write a short thank-you note to someone whose work you rely on but rarely see: the person who cleans your office, or delivers your post."},
-  {"category": "kindness", "title": "A recipe for a neighbour", "description": "Cook a double portion of something you're proud of and give half to a neighbour, along with the recipe written on a card."},
-  {"category": "kindness", "title": "The compliment relay", "description": "Pass on a compliment you heard about someone to the person it was about. People rarely hear the nice things said behind their backs."},
-  {"category": "kindness", "title": "Seed bombs for a grey corner", "description": "Make seed bombs from clay, compost and wildflower seeds and scatter them on a neglected patch of ground near you."},
-  {"category": "kindness", "title": "A voice note for a grandparent", "description": "Record a voice note telling an older relative about your week, and ask them a question about their life at your age."},
-  {"category": "kindness", "title": "Stock the little free pantry", "description": "Fill a bag with tins, tea and treats for your local food bank or community fridge, and add a cheerful handwritten note."},
-  {"category": "kindness", "title": "Teach someone a small skill", "description": "Teach someone something you know how to do in fifteen minutes: a knot, a recipe, a keyboard shortcut, a card game."},
-  {"category": "kindness", "title": "A care package for a new parent", "description": "Put together a care package for someone with a new baby: snacks they can eat with one hand, a good podcast list, a note."},
-  {"category": "kindness", "title": "Write the review they deserve", "description": "Write a warm, detailed online review for a small local business you love. Mention a staff member by name if you can."}
+  {
+    "category": "writing",
+    "title": "The group chat novel",
+    "description": "Write a short story told entirely through a group chat. Let the plot happen in the gaps between messages, the typing bubbles and the one person who always replies a day late."
+  },
+  {
+    "category": "writing",
+    "title": "Your unsent texts",
+    "description": "Write the message you drafted and deleted. Then write the reply you secretly hoped for. Keep both somewhere only you can find."
+  },
+  {
+    "category": "writing",
+    "title": "A cover letter for your dream life",
+    "description": "Write a cover letter applying for the life you actually want. Describe your qualifications honestly, including the weird ones."
+  },
+  {
+    "category": "writing",
+    "title": "Reviews of your exes' playlists",
+    "description": "Write affectionate one-paragraph reviews of songs that remind you of past chapters. No names needed, just the feeling and the year."
+  },
+  {
+    "category": "writing",
+    "title": "The 2am notes app",
+    "description": "Open your notes app and find the strangest thing you wrote at night. Turn it into the opening line of a story or poem."
+  },
+  {
+    "category": "writing",
+    "title": "Manifesto for your twenties",
+    "description": "Write ten rules you would give your younger self, or ten you're making for the next decade. Keep each one to a single sentence."
+  },
+  {
+    "category": "writing",
+    "title": "Overheard on the commute",
+    "description": "Collect three fragments of conversation you overhear this week. Use the oddest one as the first line of a 300-word story."
+  },
+  {
+    "category": "writing",
+    "title": "A eulogy for an old phone",
+    "description": "Write a dramatic eulogy for a phone, laptop or pair of headphones that saw you through a big year."
+  },
+  {
+    "category": "writing",
+    "title": "The flatshare chronicles",
+    "description": "Write a short sitcom scene set in a shared kitchen. Every housemate has an unspoken rule about the dishes."
+  },
+  {
+    "category": "writing",
+    "title": "Letters to your future boss",
+    "description": "Write a letter to the person you'll be working for in five years. Tell them what you need to do your best work."
+  },
+  {
+    "category": "writing",
+    "title": "Newsletter of one",
+    "description": "Start a tiny weekly newsletter for one friend: three things you noticed, one thing you made and one question for them."
+  },
+  {
+    "category": "build",
+    "title": "A side project in a weekend",
+    "description": "Pick one small annoyance in your week and build the simplest possible tool that fixes it by Sunday night. Ugly is allowed."
+  },
+  {
+    "category": "build",
+    "title": "A shared flat dashboard",
+    "description": "Make a simple page for your household: bin day, whose turn it is to buy loo roll and the Wi-Fi password, all in one place."
+  },
+  {
+    "category": "build",
+    "title": "A personal website that feels like you",
+    "description": "Build a one-page site that looks like your bedroom or your handwriting rather than a template. Add one thing that makes visitors smile."
+  },
+  {
+    "category": "build",
+    "title": "The friend birthday bot",
+    "description": "Make a little script or spreadsheet that reminds you a week before friends' birthdays, with a note about what they're into lately."
+  },
+  {
+    "category": "build",
+    "title": "A budget you'll actually open",
+    "description": "Design a money tracker around how you really spend, with categories like 'coffee I needed' and 'treats I earned'."
+  },
+  {
+    "category": "build",
+    "title": "A playlist from the weather",
+    "description": "Build a tool that picks music based on today's forecast in your city. Drizzle deserves its own genre."
+  },
+  {
+    "category": "build",
+    "title": "A habit tracker with mercy",
+    "description": "Make a habit tracker that celebrates streaks but forgives missed days. Design what 'starting again' looks like."
+  },
+  {
+    "category": "build",
+    "title": "Restore something secondhand",
+    "description": "Buy a broken lamp, chair or radio from a charity shop and bring it back to life. Document every step."
+  },
+  {
+    "category": "build",
+    "title": "A tiny game in an evening",
+    "description": "Make a game with one button and one rule. Share it with three friends and watch where they get stuck."
+  },
+  {
+    "category": "build",
+    "title": "The meal-plan randomiser",
+    "description": "Build something that picks five dinners from what you already know how to cook, so the weekly shop decides itself."
+  },
+  {
+    "category": "build",
+    "title": "A map of your favourite spots",
+    "description": "Make a personal map of cafés, benches and corners in your city, each with one line about why it matters."
+  },
+  {
+    "category": "make",
+    "title": "A film photo month",
+    "description": "Shoot one roll of film over a month without checking anything. Get it developed and make a small zine from the results."
+  },
+  {
+    "category": "make",
+    "title": "Mend it visibly",
+    "description": "Fix a hole in a jumper or a pair of jeans with bright thread on purpose, so the repair becomes the best part."
+  },
+  {
+    "category": "make",
+    "title": "A zine about your neighbourhood",
+    "description": "Make an eight-page folded zine about the street you live on: the best takeaway, the loudest bird, the friendliest dog."
+  },
+  {
+    "category": "make",
+    "title": "Ceramics, badly",
+    "description": "Book a beginner pottery class or buy air-dry clay and make a mug that is lopsided and entirely yours."
+  },
+  {
+    "category": "make",
+    "title": "A soundtrack for your commute",
+    "description": "Record ten seconds of sound on every journey for a week. Layer them into a two-minute piece."
+  },
+  {
+    "category": "make",
+    "title": "Thrift flip",
+    "description": "Buy one piece of clothing secondhand and change it: crop it, dye it, embroider it or swap the buttons."
+  },
+  {
+    "category": "make",
+    "title": "Sketch your coffee orders",
+    "description": "Draw every drink you buy for two weeks on the back of the receipt. Bind them into a tiny book."
+  },
+  {
+    "category": "make",
+    "title": "A cookbook of your mum's (or your own) recipes",
+    "description": "Collect five dishes from your family or friends, photograph them on your phone and make a simple printed booklet."
+  },
+  {
+    "category": "make",
+    "title": "Plant propagation station",
+    "description": "Take cuttings from a friend's plants and grow new ones in jars on your windowsill. Give them away with care notes."
+  },
+  {
+    "category": "make",
+    "title": "Self-portrait every birthday",
+    "description": "Start a tradition: one self-portrait each birthday in any medium. In ten years you'll have a gallery."
+  },
+  {
+    "category": "make",
+    "title": "Make a candle for a memory",
+    "description": "Pour a candle and choose a scent that matches a specific place or summer. Name it after the memory."
+  },
+  {
+    "category": "together",
+    "title": "A supper club for six",
+    "description": "Host a monthly dinner where each guest brings one dish and one friend the others haven't met."
+  },
+  {
+    "category": "together",
+    "title": "Run club, but slow",
+    "description": "Start a weekly walk-or-jog group where the only rule is that everyone finishes together and gets coffee after."
+  },
+  {
+    "category": "together",
+    "title": "Playlist swap night",
+    "description": "Everyone brings five songs that changed their year. Play them in turn and tell the story behind each one."
+  },
+  {
+    "category": "together",
+    "title": "A skills swap afternoon",
+    "description": "Gather friends and trade lessons: someone teaches knife skills, someone teaches spreadsheets, someone teaches a dance move."
+  },
+  {
+    "category": "together",
+    "title": "Presentation night",
+    "description": "Each friend gives a five-minute slideshow on a niche obsession. Topics have included pigeons, fonts and every Nicolas Cage film."
+  },
+  {
+    "category": "together",
+    "title": "The flat dinner rota",
+    "description": "Take turns cooking for your housemates once a week. The cook picks the music, everyone else washes up."
+  },
+  {
+    "category": "together",
+    "title": "A friendship time capsule",
+    "description": "Each friend writes a prediction for the group one year from now. Seal them and open them at the same table next year."
+  },
+  {
+    "category": "together",
+    "title": "Board game café crawl",
+    "description": "Pick a game nobody knows, learn it together and stay until someone wins at least once."
+  },
+  {
+    "category": "together",
+    "title": "Co-working Sundays",
+    "description": "Meet friends at someone's kitchen table or a library to work on personal projects side by side for three hours."
+  },
+  {
+    "category": "together",
+    "title": "Book club with a twist",
+    "description": "Everyone reads a different book on the same theme, then pitches theirs to the group in two minutes."
+  },
+  {
+    "category": "together",
+    "title": "A picnic with strangers",
+    "description": "Invite people from a local group or app to a park picnic. Bring a blanket big enough for one more."
+  },
+  {
+    "category": "adventures",
+    "title": "A one-way train ticket",
+    "description": "Buy a train ticket to a town you've never heard of, leaving before nine. Decide everything else when you arrive."
+  },
+  {
+    "category": "adventures",
+    "title": "Solo dinner date",
+    "description": "Take yourself out somewhere nice without your phone on the table. Order dessert first if you want."
+  },
+  {
+    "category": "adventures",
+    "title": "Sunrise somewhere high",
+    "description": "Set an alarm for dawn and climb to the highest point nearby. Bring a flask and someone who won't complain."
+  },
+  {
+    "category": "adventures",
+    "title": "Tourist in your own city",
+    "description": "Spend a Saturday doing everything a tourist would in your town, including the bus tour and the gift shop."
+  },
+  {
+    "category": "adventures",
+    "title": "Wild swim season",
+    "description": "Find a lake, river or sea spot that's safe to swim in and take your first cold dip. Celebrate with chips."
+  },
+  {
+    "category": "adventures",
+    "title": "Weekend with no plan",
+    "description": "Leave on a Friday with a bag and a budget but no bookings. Let every decision be made on the day."
+  },
+  {
+    "category": "adventures",
+    "title": "Night bus to the end of the line",
+    "description": "Ride a night bus to its last stop and walk around for twenty minutes before heading back."
+  },
+  {
+    "category": "adventures",
+    "title": "Gig of a band you've never heard",
+    "description": "Buy a cheap ticket to a small gig by someone you've never listened to. Arrive for the support act."
+  },
+  {
+    "category": "adventures",
+    "title": "Learn to camp properly",
+    "description": "Borrow a tent and spend one night outdoors somewhere you can reach by public transport."
+  },
+  {
+    "category": "adventures",
+    "title": "A city break on a tiny budget",
+    "description": "Plan a weekend away with a strict budget and treat it like a game: free museums, picnics and long walks."
+  },
+  {
+    "category": "adventures",
+    "title": "Say yes for a day",
+    "description": "For one day, say yes to every reasonable invitation or suggestion. Write down where it took you."
+  },
+  {
+    "category": "everyday-magic",
+    "title": "A Sunday reset ritual",
+    "description": "Clean one surface, buy flowers, cook something slow and lay out tomorrow's outfit. Make Monday feel kinder."
+  },
+  {
+    "category": "everyday-magic",
+    "title": "Phone-free first hour",
+    "description": "Keep your phone in another room for the first hour of the day for a week. Notice what fills the space."
+  },
+  {
+    "category": "everyday-magic",
+    "title": "A desk that feels like yours",
+    "description": "Bring one plant, one photo and one object that makes you smile to your workspace, even if it's the kitchen table."
+  },
+  {
+    "category": "everyday-magic",
+    "title": "Romanticise your commute",
+    "description": "Pick a soundtrack, a good coat and a coffee and treat your journey like the opening scene of a film."
+  },
+  {
+    "category": "everyday-magic",
+    "title": "The good-days jar",
+    "description": "Each time something small goes right, write it on a scrap of paper. Read them all on a bad day."
+  },
+  {
+    "category": "everyday-magic",
+    "title": "Fancy dinner for one",
+    "description": "Cook something properly on a weeknight, light a candle and use the nice plate, even if nobody else sees."
+  },
+  {
+    "category": "everyday-magic",
+    "title": "A new way home",
+    "description": "Take a different route home every day for a week. Notice one thing you've never seen before each time."
+  },
+  {
+    "category": "everyday-magic",
+    "title": "Main character morning",
+    "description": "Wake up twenty minutes early and do one thing purely because it feels lovely: a walk, a pastry, a good song."
+  },
+  {
+    "category": "everyday-magic",
+    "title": "Seasonal bucket list",
+    "description": "Write ten small things to do before the season ends, like the first ice cream outside or the first fire."
+  },
+  {
+    "category": "everyday-magic",
+    "title": "Rearrange your room",
+    "description": "Move your furniture around on a Sunday afternoon. It's a cheaper fresh start than moving house."
+  },
+  {
+    "category": "everyday-magic",
+    "title": "A playlist for every mood",
+    "description": "Build playlists for 'can't focus', 'need to cry' and 'feeling unstoppable', then use them on purpose."
+  },
+  {
+    "category": "curiosity",
+    "title": "A deep-dive weekend",
+    "description": "Pick one thing you've always wondered about and spend a weekend going down the rabbit hole. Present your findings to a friend."
+  },
+  {
+    "category": "curiosity",
+    "title": "Where your clothes come from",
+    "description": "Pick one item you wear often and trace where it was made, by whom and how it got to you."
+  },
+  {
+    "category": "curiosity",
+    "title": "Learn a language for a trip",
+    "description": "Learn fifty useful phrases in the language of somewhere you want to go, then book a cheap ticket to use them."
+  },
+  {
+    "category": "curiosity",
+    "title": "The history of your street",
+    "description": "Find out who lived in your building or on your street a hundred years ago. Old maps and census records help."
+  },
+  {
+    "category": "curiosity",
+    "title": "How your money works",
+    "description": "Spend an evening understanding one thing you've been avoiding: pensions, interest rates or what your payslip means."
+  },
+  {
+    "category": "curiosity",
+    "title": "Take a free online course",
+    "description": "Finish one short free course in something unrelated to your job, like astronomy, typography or psychology."
+  },
+  {
+    "category": "curiosity",
+    "title": "Learn to cook one cuisine",
+    "description": "Pick a cuisine you love eating out and learn five dishes from it properly at home."
+  },
+  {
+    "category": "curiosity",
+    "title": "Read outside your algorithm",
+    "description": "Ask three friends for a book they loved that you'd never pick yourself. Read one this month."
+  },
+  {
+    "category": "curiosity",
+    "title": "Identify the birds outside",
+    "description": "Use a free app to identify five birds you hear from your window or on your commute."
+  },
+  {
+    "category": "curiosity",
+    "title": "Ask your parents the big questions",
+    "description": "Ask an older relative how they met their first love, what scared them at your age and what they'd do differently."
+  },
+  {
+    "category": "curiosity",
+    "title": "Watch films from your birth year",
+    "description": "Watch the top five films from the year you were born and decide which one best describes you."
+  },
+  {
+    "category": "curiosity",
+    "title": "Map your own week",
+    "description": "Track how you actually spend your hours for seven days. See what surprises you."
+  },
+  {
+    "category": "what-if",
+    "title": "Four-day weeks everywhere",
+    "description": "Imagine everyone got Fridays off. What would cities, friendships and your own Fridays look like?"
+  },
+  {
+    "category": "what-if",
+    "title": "Rent paid in skills",
+    "description": "What if you could pay part of your rent by teaching, fixing or cooking? Design how it would work."
+  },
+  {
+    "category": "what-if",
+    "title": "A social network with no likes",
+    "description": "What if posts disappeared after a day and nobody could see numbers? Sketch what people would share."
+  },
+  {
+    "category": "what-if",
+    "title": "Swap lives for a week",
+    "description": "If you could swap routines with any friend for a week, whose would you choose and what would you learn?"
+  },
+  {
+    "category": "what-if",
+    "title": "If you didn't need money",
+    "description": "Write down what you'd do every day if money were not a concern. Then find one small part you could start now."
+  },
+  {
+    "category": "what-if",
+    "title": "A city designed by your generation",
+    "description": "What if 18 to 40 year olds redesigned your town? Pick three changes and draw a map."
+  },
+  {
+    "category": "what-if",
+    "title": "Sabbaticals for everyone",
+    "description": "Imagine everyone got three months off every five years. Plan exactly how you'd spend yours."
+  },
+  {
+    "category": "what-if",
+    "title": "If animals voted",
+    "description": "Imagine the pigeons, foxes and cats in your area could vote. Write the manifesto of each party."
+  },
+  {
+    "category": "what-if",
+    "title": "Phones only worked at home",
+    "description": "What if mobile data stopped working outside your front door? Describe a day out in this world."
+  },
+  {
+    "category": "what-if",
+    "title": "A library for everything",
+    "description": "What if you could borrow tools, tents, cameras and ball gowns like library books? List what you'd borrow first."
+  },
+  {
+    "category": "what-if",
+    "title": "Your job as a video game",
+    "description": "Turn your work or studies into a game: what are the levels, the bosses and the power-ups?"
+  },
+  {
+    "category": "kindness",
+    "title": "Voice note a friend",
+    "description": "Send a friend a voice note just to tell them why you're glad they exist. No reason needed."
+  },
+  {
+    "category": "kindness",
+    "title": "Pay the coffee forward",
+    "description": "Pay for the next person's drink at your local café and leave before they find out."
+  },
+  {
+    "category": "kindness",
+    "title": "Review a small business",
+    "description": "Write a glowing, detailed review for a small local place you love. It matters more than you think."
+  },
+  {
+    "category": "kindness",
+    "title": "Check on your quiet friend",
+    "description": "Message the friend who hasn't posted or replied in a while. Ask how they really are."
+  },
+  {
+    "category": "kindness",
+    "title": "Teach someone a skill",
+    "description": "Spend an hour teaching someone something you know: a CV, a recipe, a guitar chord, a budgeting trick."
+  },
+  {
+    "category": "kindness",
+    "title": "Leave a book with a note",
+    "description": "Leave a book you loved on a train or bench with a note inside for whoever finds it."
+  },
+  {
+    "category": "kindness",
+    "title": "Cook for someone going through it",
+    "description": "Drop off a home-cooked meal for a friend who's moving, grieving, job hunting or just exhausted."
+  },
+  {
+    "category": "kindness",
+    "title": "Give the compliment",
+    "description": "When you think something nice about someone, say it out loud today, to a colleague, a friend or a stranger."
+  },
+  {
+    "category": "kindness",
+    "title": "Mentor someone younger",
+    "description": "Offer half an hour to someone starting out in your field. Share what you wish you'd known."
+  },
+  {
+    "category": "kindness",
+    "title": "Donate a skill, not just money",
+    "description": "Offer a charity or community group a few hours of your design, writing, coding or organising skills."
+  },
+  {
+    "category": "kindness",
+    "title": "Thank a former teacher",
+    "description": "Find a teacher, manager or coach who helped you and send them a message saying what they did."
+  }
 ]
