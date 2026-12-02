@@ -70,8 +70,8 @@ Settings live in `public.app_settings`: `auto_approve` (default `false`, so comm
 
 - The browser only holds the anon key. Tables are not readable or writable by `anon`; everything goes through `security definer` RPCs: `get_ideas`, `get_idea`, `record_discovery`, `submit_idea`, `report_idea`. `moderate_idea` requires a signed-in user listed in `public.admins`.
 - Only `approved` ideas are ever returned to the public. New contributions are `pending` until approved.
-- `submit_idea` re-validates everything server-side: lengths, category enum, no links or email addresses, blocked terms, duplicate titles, an approved parent, a honeypot field, a minimum 3 seconds of form time, and rate limits (3 per 10 minutes per visitor, plus a global cap). Visitors are identified by a salted hash of IP + user agent; raw IPs are not stored.
-- Reports are one per visitor per idea; at 3 unresolved reports an idea is hidden until a meadow-keeper reviews it.
+- `submit_idea` re-validates everything server-side: lengths, category enum, no links or email addresses, blocked terms, duplicate titles, an approved parent, a honeypot field, a minimum 3 seconds of form time, and rate limits (3 per 10 minutes and 12 per day per visitor, 300 per hour site-wide). Visitors are identified by a salted SHA-256 hash of their IP address; raw IPs are not stored.
+- Reports are one per visitor per idea (max 20 per hour); at 3 unresolved reports an idea is hidden until a meadow-keeper reviews it.
 
 ## Artwork
 
