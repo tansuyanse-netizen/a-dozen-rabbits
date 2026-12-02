@@ -1,0 +1,159 @@
+{
+  "sprites": {
+    "rabbits/ginger/sit.png": {
+      "w": 229,
+      "h": 300,
+      "sheetW": 259,
+      "sheetH": 340
+    },
+    "rabbits/spotted/sit.png": {
+      "w": 272,
+      "h": 300,
+      "sheetW": 288,
+      "sheetH": 318
+    },
+    "rabbits/white/sit-leaf.png": {
+      "w": 222,
+      "h": 300,
+      "sheetW": 242,
+      "sheetH": 327
+    },
+    "rabbits/lop-eared/sit.png": {
+      "w": 269,
+      "h": 256,
+      "sheetW": 269,
+      "sheetH": 256
+    },
+    "rabbits/black/sleep.png": {
+      "w": 312,
+      "h": 187,
+      "sheetW": 312,
+      "sheetH": 187
+    },
+    "rabbits/ginger/hop.png": {
+      "w": 357,
+      "h": 249,
+      "sheetW": 357,
+      "sheetH": 249
+    },
+    "rabbits/grey/hop.png": {
+      "w": 279,
+      "h": 286,
+      "sheetW": 279,
+      "sheetH": 286
+    },
+    "rabbits/ginger/nibble.png": {
+      "w": 291,
+      "h": 228,
+      "sheetW": 291,
+      "sheetH": 228
+    },
+    "rabbits/ginger/alert.png": {
+      "w": 229,
+      "h": 300,
+      "sheetW": 234,
+      "sheetH": 307
+    },
+    "rabbits/lop-eared/sleep-white.png": {
+      "w": 290,
+      "h": 178,
+      "sheetW": 290,
+      "sheetH": 178
+    },
+    "effects/zzz.png": {
+      "w": 76,
+      "h": 67,
+      "sheetW": 76,
+      "sheetH": 67
+    },
+    "environment/burrows/burrow.png": {
+      "w": 472,
+      "h": 254,
+      "sheetW": 472,
+      "sheetH": 254
+    },
+    "environment/burrows/burrow-peek.png": {
+      "w": 426,
+      "h": 243,
+      "sheetW": 426,
+      "sheetH": 243
+    },
+    "environment/flowers/white.png": {
+      "w": 147,
+      "h": 143,
+      "sheetW": 147,
+      "sheetH": 143
+    },
+    "environment/flowers/yellow.png": {
+      "w": 121,
+      "h": 124,
+      "sheetW": 121,
+      "sheetH": 124
+    },
+    "environment/flowers/purple.png": {
+      "w": 127,
+      "h": 132,
+      "sheetW": 127,
+      "sheetH": 132
+    },
+    "environment/grass/tuft-1.png": {
+      "w": 123,
+      "h": 89,
+      "sheetW": 123,
+      "sheetH": 89
+    },
+    "environment/grass/tuft-2.png": {
+      "w": 119,
+      "h": 70,
+      "sheetW": 119,
+      "sheetH": 70
+    },
+    "environment/bushes/bush-1.png": {
+      "w": 312,
+      "h": 165,
+      "sheetW": 312,
+      "sheetH": 165
+    },
+    "environment/bushes/bush-2.png": {
+      "w": 273,
+      "h": 133,
+      "sheetW": 273,
+      "sheetH": 133
+    }
+  },
+  "paper": {
+    "w": 359,
+    "h": 339,
+    "box": [
+      6,
+      6,
+      353,
+      333
+    ]
+  },
+  "cursor": {
+    "size": 40,
+    "hotspot": [
+      0,
+      0
+    ]
+  },
+  "meadow": {
+    "w": 1602,
+    "h": 871
+  },
+  "clouds": {
+    "cloud-1": {
+      "x": 100,
+      "y": 15
+    },
+    "cloud-2": {
+      "x": 750,
+      "y": 135
+    },
+    "cloud-3": {
+      "x": 1175,
+      "y": 70
+    }
+  }
+}
