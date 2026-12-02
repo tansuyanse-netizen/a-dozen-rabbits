@@ -30,20 +30,22 @@ export function PaperReveal({ idea, origin, reducedMotion, kept, onKeep, onRelea
   const [reporting, setReporting] = useState(false)
   const [reason, setReason] = useState('')
   const keepRef = useRef<HTMLButtonElement>(null)
+  const [shown, setShown] = useState<Idea | null>(null)
+
+  // reset during render so a new note never paints with the previous note's open frame
+  if (idea !== shown) {
+    setShown(idea)
+    if (idea) {
+      setReporting(false)
+      setReason('')
+      setFrame(reducedMotion ? PAPER.frames.length - 1 : 0)
+      setFlown(reducedMotion)
+      setStage(reducedMotion ? 'open' : 'folded')
+    }
+  }
 
   useEffect(() => {
-    if (!idea) return
-    setReporting(false)
-    setReason('')
-    if (reducedMotion) {
-      setFrame(9)
-      setFlown(true)
-      setStage('open')
-      return
-    }
-    setFrame(0)
-    setFlown(false)
-    setStage('folded')
+    if (!idea || reducedMotion) return
     const timers: number[] = []
     const raf = requestAnimationFrame(() => requestAnimationFrame(() => setFlown(true)))
     timers.push(
