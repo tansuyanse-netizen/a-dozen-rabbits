@@ -32,6 +32,8 @@ export const CLOUDS = Object.entries(manifest.clouds).map(([name, pos]) => ({
   src: asset(`environment/clouds/${name}.png`),
   x: pos.x,
   y: pos.y,
+  w: pos.w,
+  h: pos.h,
 }))
 
 export const PAPER = {
@@ -57,7 +59,8 @@ export function preload(src: string): Promise<void> {
       const img = new Image()
       img.decoding = 'async'
       img.onload = () => {
-        img.decode?.().then(resolve, resolve) ?? resolve()
+        if (img.decode) img.decode().then(resolve, resolve)
+        else resolve()
       }
       img.onerror = () => resolve()
       img.src = src

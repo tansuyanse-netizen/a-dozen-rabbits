@@ -204,7 +204,7 @@ def meadow():
     MANIFEST["meadow"] = {"w": x1 - x0, "h": y1 - y0}
     MANIFEST["clouds"] = {}
     for name, (cx0, cy0, cx1, cy1) in CLOUDS.items():
-        MANIFEST["clouds"][name] = {"x": cx0 - x0, "y": cy0 - y0}
+        MANIFEST["clouds"][name] = {"x": cx0 - x0, "y": cy0 - y0, **dict(zip("wh", Image.open(OUT / "environment" / "clouds" / f"{name}.png").size))}
 
 
 if __name__ == "__main__":

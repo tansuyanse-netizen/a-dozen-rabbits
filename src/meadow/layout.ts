@@ -21,6 +21,8 @@ export const BURROWS: Burrow[] = [
   { id: 'front', x: 1211, y: 769, w: 141 },
 ]
 
+const FOCUS_BURROW = BURROWS[2]
+
 export const GROUND = { top: 478, bottom: 842, left: 30, right: MEADOW.w - 30 }
 
 export interface Viewport {
@@ -36,7 +38,10 @@ export interface Viewport {
 /** "cover" fit: fills the screen, keeps proportions, crops more sky than grass. */
 export function computeViewport(width: number, height: number): Viewport {
   const scale = Math.max(width / MEADOW.w, height / MEADOW.h)
-  const offsetX = (width - MEADOW.w * scale) / 2
+  // on narrow screens, keep the big front burrow in view rather than the empty middle
+  const half = width / scale / 2
+  const centreX = Math.min(MEADOW.w - half, Math.max(half, MEADOW.w / 2, FOCUS_BURROW.x + 150 - half))
+  const offsetX = width / 2 - centreX * scale
   const offsetY = (height - MEADOW.h * scale) * 0.65
   return {
     width,
