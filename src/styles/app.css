@@ -359,6 +359,17 @@ textarea {
 
 .hud--top {
   top: 0;
+  display: grid;
+  grid-template-columns: 1fr auto 1fr;
+}
+
+.hud--top .brand {
+  grid-column: 2;
+  text-align: center;
+}
+
+.hud--top .hud__nav {
+  grid-column: 3;
 }
 
 .hud--bottom {
@@ -1013,12 +1024,13 @@ textarea {
 
 @media (max-width: 640px) {
   .hud--top {
+    display: flex;
     flex-direction: column;
-    align-items: stretch;
+    align-items: center;
     gap: 8px;
   }
-  .hud__nav {
-    justify-content: flex-start;
+  .hud--top .hud__nav {
+    justify-content: center;
   }
   .tag-button {
     font-size: 1.2rem;
