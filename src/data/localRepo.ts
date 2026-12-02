@@ -18,8 +18,9 @@ const LOG_KEY = 'local-submission-log'
 function seedIdeas(): StoredIdea[] {
   return (seed as { title: string; description: string; category: string }[])
     .filter((s) => isCategory(s.category))
-    .map((s, i) => ({
-      id: `seed-${String(i + 1).padStart(3, '0')}`,
+    .map((s) => ({
+      // keyed by title so saved notebook/report/moderation state never attaches to a rewritten idea
+      id: `seed-${s.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`,
       title: s.title,
       description: s.description,
       category: s.category as CategoryId,
