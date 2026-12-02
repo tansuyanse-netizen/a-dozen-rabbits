@@ -50,6 +50,7 @@ export class IdeaPool {
   async take(): Promise<Idea | null> {
     if (this.ideas.length === 0) await this.refill()
     const idea = this.ideas.shift() ?? null
+    if (idea) this.markSeen(idea.id)
     if (this.ideas.length < 6) void this.refill()
     return idea
   }
