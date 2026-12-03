@@ -54,7 +54,7 @@ Settings live in `public.app_settings`: `auto_approve` (default `false`, so comm
 `.github/workflows/deploy.yml` builds and publishes the site on every push to `main` (or run it by hand from the Actions tab).
 
 1. In the repo, go to **Settings → Pages** and set **Source** to **GitHub Actions** (once).
-2. Optional, for shared ideas: in **Settings → Secrets and variables → Actions → Variables**, add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` (the public anon key only). Without them the site runs in demo mode: ideas, moderation and notebooks are saved only in each visitor's browser.
+2. Optional, for shared ideas: in **Settings → Secrets and variables → Actions → Variables**, add `VITE_SUPABASE_URL` and `VITE_SUPABASE_ANON_KEY` or `VITE_SUPABASE_PUBLISHABLE_KEY` (a public key only). Without them the site runs in demo mode: ideas, moderation and notebooks are saved only in each visitor's browser.
 3. The site is served at `https://<owner>.github.io/<repo>/`; the moderation page is `…/#/admin`.
 
 ## How it works
