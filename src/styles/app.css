@@ -953,6 +953,64 @@ textarea {
   accent-color: var(--sage-deep);
 }
 
+.notebook__tabs {
+  display: flex;
+  gap: 8px;
+  margin: 4px 0 12px;
+}
+
+.notebook__tab {
+  padding: 6px 14px;
+  border: 1.5px solid var(--ink-soft);
+  border-radius: 12px 14px 11px 13px;
+  background: transparent;
+  color: inherit;
+  font-family: var(--font-hand);
+  font-size: 1.2rem;
+  cursor: pointer;
+}
+
+.notebook__tab[aria-pressed='true'] {
+  background: rgb(169 196 140 / 0.45);
+}
+
+.notebook__tab:focus-visible {
+  outline: 2px solid var(--sage-deep);
+  outline-offset: 2px;
+}
+
+.notebook__teaser {
+  margin: 2px 0 6px;
+  font-family: var(--font-hand);
+  font-size: 1.15rem;
+  color: #6b5a44;
+}
+
+.notebook__status {
+  margin: 6px 0 0;
+}
+
+.notebook__status strong {
+  font-family: var(--font-hand);
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.notebook__status[data-status='approved'] strong {
+  color: var(--sage-deep);
+}
+
+.notebook__status-note {
+  display: block;
+  font-size: 0.9rem;
+  color: #7a6a55;
+}
+
+.notebook__date {
+  font-size: 0.85rem;
+  color: #7a6a55;
+}
+
 /* ---------- admin ---------- */
 
 .admin {

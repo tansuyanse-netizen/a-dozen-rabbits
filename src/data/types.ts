@@ -40,6 +40,13 @@ export type SubmitResult =
   | { ok: true; id: string; status: IdeaStatus }
   | { ok: false; error: 'spam' | 'rate_limited' | 'invalid' | 'duplicate' | 'network'; field?: string; message: string }
 
+/** What a contributor can see about an idea they released. */
+export interface ReleasedStatus {
+  id: string
+  status: IdeaStatus
+  discoveryCount: number
+}
+
 export interface GetIdeasOptions {
   categories: CategoryId[]
   exclude: string[]
@@ -61,6 +68,8 @@ export interface IdeaRepository {
   recordDiscovery(id: string): Promise<void>
   submitIdea(idea: NewIdea): Promise<SubmitResult>
   reportIdea(id: string, reason: string): Promise<void>
+  /** status and catch count of community ideas, by id (for "My rabbits") */
+  getReleased(ids: string[]): Promise<ReleasedStatus[]>
   admin: AdminApi
 }
 

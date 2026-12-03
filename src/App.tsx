@@ -13,6 +13,7 @@ import { IdeaPool } from './data/ideaPool'
 import { repository } from './data/repository'
 import type { Idea } from './data/types'
 import { useNotebook } from './lib/notebook'
+import { useMyRabbits } from './lib/myRabbits'
 import { useReducedMotion } from './lib/useReducedMotion'
 import { load, save } from './lib/storage'
 import { MEADOW, PAPER, CURSOR, asset, preload, preloadAll } from './lib/assets'
@@ -54,6 +55,7 @@ function MeadowApp() {
   const viewport = useViewport()
   const reducedMotion = useReducedMotion()
   const notebook = useNotebook()
+  const myRabbits = useMyRabbits()
   const field = useRef<RabbitFieldHandle>(null)
   const pool = useMemo(() => new IdeaPool(), [])
   const [ready, setReady] = useState(false)
@@ -219,13 +221,21 @@ function MeadowApp() {
         }}
         onRemove={notebook.remove}
         onToggleTried={notebook.toggleTried}
+        released={myRabbits.entries}
+        releasedStatus={myRabbits.statuses}
+        releasedChecked={myRabbits.checked}
+        onCheckReleased={myRabbits.refresh}
+        onForget={myRabbits.forget}
       />
       <AddRabbitForm
         open={addOpen}
         parent={growFrom}
         defaultCategory={categories.length === 1 ? categories[0] : null}
         onClose={() => setAddOpen(false)}
-        onReleased={() => window.setTimeout(() => field.current?.welcomeNewRabbit(), 300)}
+        onReleased={(_status, idea) => {
+          myRabbits.add({ ...idea, releasedAt: new Date().toISOString() })
+          window.setTimeout(() => field.current?.welcomeNewRabbit(), 300)
+        }}
       />
     </div>
   )

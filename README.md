@@ -68,10 +68,11 @@ Settings live in `public.app_settings`: `auto_approve` (default `false`, so comm
 - **How many rabbits**: the meadow shows a rotating sample of ideas, not one rabbit per idea. Target and maximum per screen size are in `POPULATION` (`src/rabbits/population.ts`): desktop 5–6 (max 8), tablet 3–4 (max 6), phone 2–3 (max 4). Rabbits arrive one at a time from burrows or the edges, sometimes wander off, and are replaced 3–8 s after a catch. Each visible rabbit carries a different idea, preferring ones you haven't caught yet and matching your chosen kinds of idea.
 - **Community teasers**: “What is your rabbit thinking?” on the Add a rabbit form is optional (max 80 characters, no links). It is moderated with the rest of the idea and shown on the moderation page.
 - **Notebook**, seen ideas, chosen categories and the intro note use `localStorage` only; no account is needed.
+- **My rabbits** (a page in the notebook) lists the ideas released from this browser, with their status (resting in the burrow, in the meadow, taking a break, not released) and how many times they've been caught. Only the idea ids are stored locally; the status and catch count come from `get_released`, which returns just `id`, `status` and `discovery_count` for community ideas. The list doesn't follow someone to another device.
 
 ### Security and moderation
 
-- The browser only holds the anon key. Tables are not readable or writable by `anon`; everything goes through `security definer` RPCs: `get_ideas`, `get_idea`, `record_discovery`, `submit_idea`, `report_idea`. `moderate_idea` requires a signed-in user listed in `public.admins`.
+- The browser only holds the anon key. Tables are not readable or writable by `anon`; everything goes through `security definer` RPCs: `get_ideas`, `get_idea`, `record_discovery`, `submit_idea`, `report_idea`, `get_released`. `moderate_idea` requires a signed-in user listed in `public.admins`.
 - Only `approved` ideas are ever returned to the public. New contributions are `pending` until approved.
 - `submit_idea` re-validates everything server-side: lengths, category enum, no links or email addresses, blocked terms, duplicate titles, an approved parent, a honeypot field, a minimum 3 seconds of form time, and rate limits (3 per 10 minutes and 12 per day per visitor, 300 per hour site-wide). Visitors are identified by a salted SHA-256 hash of their IP address; raw IPs are not stored.
 - Reports are one per visitor per idea (max 20 per hour); at 3 unresolved reports an idea is hidden until a meadow-keeper reviews it.
