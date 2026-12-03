@@ -97,11 +97,11 @@ begin
     return json_build_object('ok', false, 'error', 'invalid', 'field', 'name', 'message', 'Names should be 40 characters or fewer.');
   end if;
 
-  if th is not null and lower(th) ~ '(https?://|www\.|\.(com|net|org|io|ru|xyz)\b|@[a-z0-9-]+\.)' then
+  if th is not null and lower(th) ~ '(https?://|www\.|\.(com|net|org|io|ru|xyz)\y|@[a-z0-9-]+\.)' then
     return json_build_object('ok', false, 'error', 'invalid', 'field', 'teaser', 'message', 'Links and email addresses can''t be released into the meadow.');
   end if;
   haystack := lower(t || ' ' || d || ' ' || coalesce(th, '') || ' ' || coalesce(n, ''));
-  if haystack ~ '(https?://|www\.|\.(com|net|org|io|ru|xyz)\b|@[a-z0-9-]+\.)' then
+  if haystack ~ '(https?://|www\.|\.(com|net|org|io|ru|xyz)\y|@[a-z0-9-]+\.)' then
     return json_build_object('ok', false, 'error', 'invalid', 'field', 'description', 'message', 'Links and email addresses can''t be released into the meadow.');
   end if;
   if exists (select 1 from public.blocked_terms b where haystack ~ ('\m' || b.term || '\M')) then
