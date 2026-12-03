@@ -15,7 +15,7 @@ import type { Idea } from './data/types'
 import { useNotebook } from './lib/notebook'
 import { useReducedMotion } from './lib/useReducedMotion'
 import { load, save } from './lib/storage'
-import { MEADOW, PAPER, CURSOR, preload, preloadAll } from './lib/assets'
+import { MEADOW, PAPER, CURSOR, asset, preload, preloadAll } from './lib/assets'
 import { isCategory, type CategoryId } from './lib/categories'
 
 interface Reveal {
@@ -71,7 +71,7 @@ function MeadowApp() {
   useEffect(() => {
     void preload(MEADOW.clearSkySrc).then(() => setReady(true))
     const sprites = CHARACTERS.flatMap((c) => Object.values(c.poses).map((p) => p.src))
-    void preloadAll([...PAPER.frames, ...sprites, CURSOR.src, CURSOR.src2x])
+    void preloadAll([...PAPER.frames, ...sprites, CURSOR.src, CURSOR.src2x, asset('effects/thought-bubble.png')])
   }, [])
 
   useEffect(() => {
@@ -86,10 +86,10 @@ function MeadowApp() {
   }, [toast])
 
   const onCatch = useCallback(
-    async (rabbitKey: number, origin: Point) => {
+    async (rabbitKey: number, origin: Point, carried: Idea | null) => {
       if (catching.current) return
       catching.current = true
-      const idea = await pool.take()
+      const idea = carried ?? (await pool.take())
       catching.current = false
       if (!idea) {
         field.current?.release(rabbitKey)
@@ -128,8 +128,9 @@ function MeadowApp() {
           ref={field}
           viewport={viewport}
           reducedMotion={reducedMotion}
-          paused={introOpen}
-          onCatch={(key, at) => void onCatch(key, at)}
+          paused={introOpen || addOpen || !!reveal}
+          ideas={pool}
+          onCatch={(key, at, _character, idea) => void onCatch(key, at, idea)}
         />
         {taps.map((t) => (
           <span key={t.id} className="tap-ring" style={{ left: t.x, top: t.y }} aria-hidden="true" />

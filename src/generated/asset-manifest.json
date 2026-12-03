@@ -1,9 +1,9 @@
 {
   "sprites": {
     "rabbits/ginger/sit.png": {
-      "w": 229,
-      "h": 300,
-      "sheetW": 259,
+      "w": 192,
+      "h": 238,
+      "sheetW": 274,
       "sheetH": 340
     },
     "rabbits/spotted/sit.png": {
@@ -31,10 +31,10 @@
       "sheetH": 187
     },
     "rabbits/ginger/hop.png": {
-      "w": 357,
-      "h": 249,
-      "sheetW": 357,
-      "sheetH": 249
+      "w": 268,
+      "h": 188,
+      "sheetW": 383,
+      "sheetH": 268
     },
     "rabbits/grey/hop.png": {
       "w": 279,
@@ -43,10 +43,10 @@
       "sheetH": 286
     },
     "rabbits/ginger/nibble.png": {
-      "w": 291,
-      "h": 228,
-      "sheetW": 291,
-      "sheetH": 228
+      "w": 259,
+      "h": 200,
+      "sheetW": 370,
+      "sheetH": 286
     },
     "rabbits/ginger/alert.png": {
       "w": 229,
@@ -119,6 +119,174 @@
       "h": 133,
       "sheetW": 273,
       "sheetH": 133
+    },
+    "rabbits/dutch/hop.png": {
+      "w": 276,
+      "h": 223,
+      "sheetW": 407,
+      "sheetH": 329
+    },
+    "rabbits/dutch/sit.png": {
+      "w": 198,
+      "h": 231,
+      "sheetW": 292,
+      "sheetH": 341
+    },
+    "rabbits/dutch/nibble.png": {
+      "w": 246,
+      "h": 190,
+      "sheetW": 363,
+      "sheetH": 280
+    },
+    "rabbits/dutch/sleep.png": {
+      "w": 233,
+      "h": 147,
+      "sheetW": 343,
+      "sheetH": 217
+    },
+    "rabbits/dutch/burrow.png": {
+      "w": 301,
+      "h": 211,
+      "sheetW": 444,
+      "sheetH": 311
+    },
+    "rabbits/smoke/hop.png": {
+      "w": 262,
+      "h": 215,
+      "sheetW": 375,
+      "sheetH": 308
+    },
+    "rabbits/smoke/sit.png": {
+      "w": 187,
+      "h": 237,
+      "sheetW": 268,
+      "sheetH": 339
+    },
+    "rabbits/smoke/nibble.png": {
+      "w": 248,
+      "h": 189,
+      "sheetW": 355,
+      "sheetH": 271
+    },
+    "rabbits/smoke/sleep.png": {
+      "w": 228,
+      "h": 148,
+      "sheetW": 326,
+      "sheetH": 212
+    },
+    "rabbits/smoke/burrow.png": {
+      "w": 309,
+      "h": 208,
+      "sheetW": 442,
+      "sheetH": 298
+    },
+    "rabbits/cream/hop.png": {
+      "w": 268,
+      "h": 231,
+      "sheetW": 378,
+      "sheetH": 326
+    },
+    "rabbits/cream/sit.png": {
+      "w": 203,
+      "h": 241,
+      "sheetW": 286,
+      "sheetH": 340
+    },
+    "rabbits/cream/nibble.png": {
+      "w": 254,
+      "h": 190,
+      "sheetW": 358,
+      "sheetH": 268
+    },
+    "rabbits/cream/sleep.png": {
+      "w": 237,
+      "h": 136,
+      "sheetW": 334,
+      "sheetH": 192
+    },
+    "rabbits/cream/burrow.png": {
+      "w": 278,
+      "h": 188,
+      "sheetW": 392,
+      "sheetH": 265
+    },
+    "rabbits/ginger/sleep.png": {
+      "w": 240,
+      "h": 144,
+      "sheetW": 343,
+      "sheetH": 206
+    },
+    "rabbits/ginger/burrow.png": {
+      "w": 293,
+      "h": 193,
+      "sheetW": 418,
+      "sheetH": 276
+    },
+    "rabbits/lop/hop.png": {
+      "w": 250,
+      "h": 188,
+      "sheetW": 457,
+      "sheetH": 344
+    },
+    "rabbits/lop/sit.png": {
+      "w": 217,
+      "h": 186,
+      "sheetW": 397,
+      "sheetH": 340
+    },
+    "rabbits/lop/nibble.png": {
+      "w": 245,
+      "h": 159,
+      "sheetW": 448,
+      "sheetH": 291
+    },
+    "rabbits/lop/sleep.png": {
+      "w": 257,
+      "h": 134,
+      "sheetW": 470,
+      "sheetH": 245
+    },
+    "rabbits/lop/burrow.png": {
+      "w": 281,
+      "h": 185,
+      "sheetW": 514,
+      "sheetH": 338
+    },
+    "rabbits/speckled/hop.png": {
+      "w": 273,
+      "h": 213,
+      "sheetW": 391,
+      "sheetH": 305
+    },
+    "rabbits/speckled/sit.png": {
+      "w": 211,
+      "h": 237,
+      "sheetW": 302,
+      "sheetH": 339
+    },
+    "rabbits/speckled/nibble.png": {
+      "w": 250,
+      "h": 200,
+      "sheetW": 358,
+      "sheetH": 286
+    },
+    "rabbits/speckled/sleep.png": {
+      "w": 251,
+      "h": 150,
+      "sheetW": 359,
+      "sheetH": 215
+    },
+    "rabbits/speckled/burrow.png": {
+      "w": 283,
+      "h": 213,
+      "sheetW": 405,
+      "sheetH": 305
+    },
+    "effects/thought-bubble.png": {
+      "w": 640,
+      "h": 443,
+      "sheetW": 640,
+      "sheetH": 443
     }
   },
   "paper": {

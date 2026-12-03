@@ -6,6 +6,8 @@ export interface Idea {
   id: string
   title: string
   description: string
+  /** the rabbit's thought: a short hint shown before the idea is caught; null means use a category fallback */
+  teaser: string | null
   category: CategoryId
   contributorName: string | null
   createdAt: string
@@ -24,6 +26,7 @@ export interface ModeratedIdea extends Idea {
 export interface NewIdea {
   title: string
   description: string
+  teaser: string
   category: CategoryId
   contributorName: string
   parentId: string | null

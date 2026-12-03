@@ -2,501 +2,601 @@
   {
     "category": "writing",
     "title": "The group chat novel",
-    "description": "Write a short story told entirely through a group chat. Let the plot happen in the gaps between messages, the typing bubbles and the one person who always replies a day late."
+    "description": "Write a short story told entirely through a group chat. Let the plot happen in the gaps between messages, the typing bubbles and the one person who always replies a day late.",
+    "teaser": "Someone left the group. Plot twist."
   },
   {
     "category": "writing",
     "title": "Your unsent texts",
-    "description": "Write the message you drafted and deleted. Then write the reply you secretly hoped for. Keep both somewhere only you can find."
+    "description": "Write the message you drafted and deleted. Then write the reply you secretly hoped for. Keep both somewhere only you can find.",
+    "teaser": "I typed it. I deleted it. Again."
   },
   {
     "category": "writing",
     "title": "A cover letter for your dream life",
-    "description": "Write a cover letter applying for the life you actually want. Describe your qualifications honestly, including the weird ones."
+    "description": "Write a cover letter applying for the life you actually want. Describe your qualifications honestly, including the weird ones.",
+    "teaser": "Applying for a life. References available."
   },
   {
     "category": "writing",
     "title": "Reviews of your exes' playlists",
-    "description": "Write affectionate one-paragraph reviews of songs that remind you of past chapters. No names needed, just the feeling and the year."
+    "description": "Write affectionate one-paragraph reviews of songs that remind you of past chapters. No names needed, just the feeling and the year.",
+    "teaser": "Four stars, would not date again."
   },
   {
     "category": "writing",
     "title": "The 2am notes app",
-    "description": "Open your notes app and find the strangest thing you wrote at night. Turn it into the opening line of a story or poem."
+    "description": "Open your notes app and find the strangest thing you wrote at night. Turn it into the opening line of a story or poem.",
+    "teaser": "What did past me mean by 'eels'?"
   },
   {
     "category": "writing",
     "title": "Manifesto for your twenties",
-    "description": "Write ten rules you would give your younger self, or ten you're making for the next decade. Keep each one to a single sentence."
+    "description": "Write ten rules you would give your younger self, or ten you're making for the next decade. Keep each one to a single sentence.",
+    "teaser": "I have rules now. Ten of them."
   },
   {
     "category": "writing",
     "title": "Overheard on the commute",
-    "description": "Collect three fragments of conversation you overhear this week. Use the oddest one as the first line of a 300-word story."
+    "description": "Collect three fragments of conversation you overhear this week. Use the oddest one as the first line of a 300-word story.",
+    "teaser": "I wasn't eavesdropping. Mostly."
   },
   {
     "category": "writing",
     "title": "A eulogy for an old phone",
-    "description": "Write a dramatic eulogy for a phone, laptop or pair of headphones that saw you through a big year."
+    "description": "Write a dramatic eulogy for a phone, laptop or pair of headphones that saw you through a big year.",
+    "teaser": "It held every selfie. Rest well."
   },
   {
     "category": "writing",
     "title": "The flatshare chronicles",
-    "description": "Write a short sitcom scene set in a shared kitchen. Every housemate has an unspoken rule about the dishes."
+    "description": "Write a short sitcom scene set in a shared kitchen. Every housemate has an unspoken rule about the dishes.",
+    "teaser": "Who keeps eating the fancy cheese?"
   },
   {
     "category": "writing",
     "title": "Letters to your future boss",
-    "description": "Write a letter to the person you'll be working for in five years. Tell them what you need to do your best work."
+    "description": "Write a letter to the person you'll be working for in five years. Tell them what you need to do your best work.",
+    "teaser": "Dear person I haven't met yet..."
   },
   {
     "category": "writing",
     "title": "Newsletter of one",
-    "description": "Start a tiny weekly newsletter for one friend: three things you noticed, one thing you made and one question for them."
+    "description": "Start a tiny weekly newsletter for one friend: three things you noticed, one thing you made and one question for them.",
+    "teaser": "Extremely exclusive. Circulation: one."
   },
   {
     "category": "build",
     "title": "A side project in a weekend",
-    "description": "Pick one small annoyance in your week and build the simplest possible tool that fixes it by Sunday night. Ugly is allowed."
+    "description": "Pick one small annoyance in your week and build the simplest possible tool that fixes it by Sunday night. Ugly is allowed.",
+    "teaser": "This annoys me. I could fix it."
   },
   {
     "category": "build",
     "title": "A shared flat dashboard",
-    "description": "Make a simple page for your household: bin day, whose turn it is to buy loo roll and the Wi-Fi password, all in one place."
+    "description": "Make a simple page for your household: bin day, whose turn it is to buy loo roll and the Wi-Fi password, all in one place.",
+    "teaser": "Whose turn is it? Finally, proof."
   },
   {
     "category": "build",
     "title": "A personal website that feels like you",
-    "description": "Build a one-page site that looks like your bedroom or your handwriting rather than a template. Add one thing that makes visitors smile."
+    "description": "Build a one-page site that looks like your bedroom or your handwriting rather than a template. Add one thing that makes visitors smile.",
+    "teaser": "The internet, but it smells like my room."
   },
   {
     "category": "build",
     "title": "The friend birthday bot",
-    "description": "Make a little script or spreadsheet that reminds you a week before friends' birthdays, with a note about what they're into lately."
+    "description": "Make a little script or spreadsheet that reminds you a week before friends' birthdays, with a note about what they're into lately.",
+    "teaser": "Never again the 11pm birthday panic."
   },
   {
     "category": "build",
     "title": "A budget you'll actually open",
-    "description": "Design a money tracker around how you really spend, with categories like 'coffee I needed' and 'treats I earned'."
+    "description": "Design a money tracker around how you really spend, with categories like 'coffee I needed' and 'treats I earned'.",
+    "teaser": "Money, but less scary. Hear me out."
   },
   {
     "category": "build",
     "title": "A playlist from the weather",
-    "description": "Build a tool that picks music based on today's forecast in your city. Drizzle deserves its own genre."
+    "description": "Build a tool that picks music based on today's forecast in your city. Drizzle deserves its own genre.",
+    "teaser": "Drizzle deserves a better soundtrack."
   },
   {
     "category": "build",
     "title": "A habit tracker with mercy",
-    "description": "Make a habit tracker that celebrates streaks but forgives missed days. Design what 'starting again' looks like."
+    "description": "Make a habit tracker that celebrates streaks but forgives missed days. Design what 'starting again' looks like.",
+    "teaser": "A to-do list that forgives me."
   },
   {
     "category": "build",
     "title": "Restore something secondhand",
-    "description": "Buy a broken lamp, chair or radio from a charity shop and bring it back to life. Document every step."
+    "description": "Buy a broken lamp, chair or radio from a charity shop and bring it back to life. Document every step.",
+    "teaser": "This lamp deserves a second chance."
   },
   {
     "category": "build",
     "title": "A tiny game in an evening",
-    "description": "Make a game with one button and one rule. Share it with three friends and watch where they get stuck."
+    "description": "Make a game with one button and one rule. Share it with three friends and watch where they get stuck.",
+    "teaser": "One button. Unreasonable amounts of fun."
   },
   {
     "category": "build",
     "title": "The meal-plan randomiser",
-    "description": "Build something that picks five dinners from what you already know how to cook, so the weekly shop decides itself."
+    "description": "Build something that picks five dinners from what you already know how to cook, so the weekly shop decides itself.",
+    "teaser": "I've been overthinking dinner."
   },
   {
     "category": "build",
     "title": "A map of your favourite spots",
-    "description": "Make a personal map of cafés, benches and corners in your city, each with one line about why it matters."
+    "description": "Make a personal map of cafés, benches and corners in your city, each with one line about why it matters.",
+    "teaser": "X marks the best bench in town."
   },
   {
     "category": "make",
     "title": "A film photo month",
-    "description": "Shoot one roll of film over a month without checking anything. Get it developed and make a small zine from the results."
+    "description": "Shoot one roll of film over a month without checking anything. Get it developed and make a small zine from the results.",
+    "teaser": "No previews. Pure suspense."
   },
   {
     "category": "make",
     "title": "Mend it visibly",
-    "description": "Fix a hole in a jumper or a pair of jeans with bright thread on purpose, so the repair becomes the best part."
+    "description": "Fix a hole in a jumper or a pair of jeans with bright thread on purpose, so the repair becomes the best part.",
+    "teaser": "This hole is now a feature."
   },
   {
     "category": "make",
     "title": "A zine about your neighbourhood",
-    "description": "Make an eight-page folded zine about the street you live on: the best takeaway, the loudest bird, the friendliest dog."
+    "description": "Make an eight-page folded zine about the street you live on: the best takeaway, the loudest bird, the friendliest dog.",
+    "teaser": "Breaking news from my street."
   },
   {
     "category": "make",
     "title": "Ceramics, badly",
-    "description": "Book a beginner pottery class or buy air-dry clay and make a mug that is lopsided and entirely yours."
+    "description": "Book a beginner pottery class or buy air-dry clay and make a mug that is lopsided and entirely yours.",
+    "teaser": "This might require more glue."
   },
   {
     "category": "make",
     "title": "A soundtrack for your commute",
-    "description": "Record ten seconds of sound on every journey for a week. Layer them into a two-minute piece."
+    "description": "Record ten seconds of sound on every journey for a week. Layer them into a two-minute piece.",
+    "teaser": "The 8:14 has a surprisingly good beat."
   },
   {
     "category": "make",
     "title": "Thrift flip",
-    "description": "Buy one piece of clothing secondhand and change it: crop it, dye it, embroider it or swap the buttons."
+    "description": "Buy one piece of clothing secondhand and change it: crop it, dye it, embroider it or swap the buttons.",
+    "teaser": "Scissors, dye and a little audacity."
   },
   {
     "category": "make",
     "title": "Sketch your coffee orders",
-    "description": "Draw every drink you buy for two weeks on the back of the receipt. Bind them into a tiny book."
+    "description": "Draw every drink you buy for two weeks on the back of the receipt. Bind them into a tiny book.",
+    "teaser": "A tiny gallery of oat lattes."
   },
   {
     "category": "make",
     "title": "A cookbook of your mum's (or your own) recipes",
-    "description": "Collect five dishes from your family or friends, photograph them on your phone and make a simple printed booklet."
+    "description": "Collect five dishes from your family or friends, photograph them on your phone and make a simple printed booklet.",
+    "teaser": "Grandma never wrote it down."
   },
   {
     "category": "make",
     "title": "Plant propagation station",
-    "description": "Take cuttings from a friend's plants and grow new ones in jars on your windowsill. Give them away with care notes."
+    "description": "Take cuttings from a friend's plants and grow new ones in jars on your windowsill. Give them away with care notes.",
+    "teaser": "Plants that multiply when nobody's looking."
   },
   {
     "category": "make",
     "title": "Self-portrait every birthday",
-    "description": "Start a tradition: one self-portrait each birthday in any medium. In ten years you'll have a gallery."
+    "description": "Start a tradition: one self-portrait each birthday in any medium. In ten years you'll have a gallery.",
+    "teaser": "A very slow selfie, one year per frame."
   },
   {
     "category": "make",
     "title": "Make a candle for a memory",
-    "description": "Pour a candle and choose a scent that matches a specific place or summer. Name it after the memory."
+    "description": "Pour a candle and choose a scent that matches a specific place or summer. Name it after the memory.",
+    "teaser": "What does last August smell like?"
   },
   {
     "category": "together",
     "title": "A supper club for six",
-    "description": "Host a monthly dinner where each guest brings one dish and one friend the others haven't met."
+    "description": "Host a monthly dinner where each guest brings one dish and one friend the others haven't met.",
+    "teaser": "Six chairs. One slightly ambitious menu."
   },
   {
     "category": "together",
     "title": "Run club, but slow",
-    "description": "Start a weekly walk-or-jog group where the only rule is that everyone finishes together and gets coffee after."
+    "description": "Start a weekly walk-or-jog group where the only rule is that everyone finishes together and gets coffee after.",
+    "teaser": "Nobody said running had to be fast."
   },
   {
     "category": "together",
     "title": "Playlist swap night",
-    "description": "Everyone brings five songs that changed their year. Play them in turn and tell the story behind each one."
+    "description": "Everyone brings five songs that changed their year. Play them in turn and tell the story behind each one.",
+    "teaser": "This song explains my entire year."
   },
   {
     "category": "together",
     "title": "A skills swap afternoon",
-    "description": "Gather friends and trade lessons: someone teaches knife skills, someone teaches spreadsheets, someone teaches a dance move."
+    "description": "Gather friends and trade lessons: someone teaches knife skills, someone teaches spreadsheets, someone teaches a dance move.",
+    "teaser": "I'll trade you knife skills for spreadsheets."
   },
   {
     "category": "together",
     "title": "Presentation night",
-    "description": "Each friend gives a five-minute slideshow on a niche obsession. Topics have included pigeons, fonts and every Nicolas Cage film."
+    "description": "Each friend gives a five-minute slideshow on a niche obsession. Topics have included pigeons, fonts and every Nicolas Cage film.",
+    "teaser": "Five slides on my love of bridges."
   },
   {
     "category": "together",
     "title": "The flat dinner rota",
-    "description": "Take turns cooking for your housemates once a week. The cook picks the music, everyone else washes up."
+    "description": "Take turns cooking for your housemates once a week. The cook picks the music, everyone else washes up.",
+    "teaser": "Tonight's chef has strong opinions."
   },
   {
     "category": "together",
     "title": "A friendship time capsule",
-    "description": "Each friend writes a prediction for the group one year from now. Seal them and open them at the same table next year."
+    "description": "Each friend writes a prediction for the group one year from now. Seal them and open them at the same table next year.",
+    "teaser": "Bold predictions, sealed. No peeking."
   },
   {
     "category": "together",
     "title": "Board game café crawl",
-    "description": "Pick a game nobody knows, learn it together and stay until someone wins at least once."
+    "description": "Pick a game nobody knows, learn it together and stay until someone wins at least once.",
+    "teaser": "Nobody knows the rules. Perfect."
   },
   {
     "category": "together",
     "title": "Co-working Sundays",
-    "description": "Meet friends at someone's kitchen table or a library to work on personal projects side by side for three hours."
+    "description": "Meet friends at someone's kitchen table or a library to work on personal projects side by side for three hours.",
+    "teaser": "Productivity, but with snacks and company."
   },
   {
     "category": "together",
     "title": "Book club with a twist",
-    "description": "Everyone reads a different book on the same theme, then pitches theirs to the group in two minutes."
+    "description": "Everyone reads a different book on the same theme, then pitches theirs to the group in two minutes.",
+    "teaser": "Everyone read something different. Chaos ensues."
   },
   {
     "category": "together",
     "title": "A picnic with strangers",
-    "description": "Invite people from a local group or app to a park picnic. Bring a blanket big enough for one more."
+    "description": "Invite people from a local group or app to a park picnic. Bring a blanket big enough for one more.",
+    "teaser": "A blanket, some snacks, a few strangers."
   },
   {
     "category": "adventures",
     "title": "A one-way train ticket",
-    "description": "Buy a train ticket to a town you've never heard of, leaving before nine. Decide everything else when you arrive."
+    "description": "Buy a train ticket to a town you've never heard of, leaving before nine. Decide everything else when you arrive.",
+    "teaser": "Destination: somewhere."
   },
   {
     "category": "adventures",
     "title": "Solo dinner date",
-    "description": "Take yourself out somewhere nice without your phone on the table. Order dessert first if you want."
+    "description": "Take yourself out somewhere nice without your phone on the table. Order dessert first if you want.",
+    "teaser": "Table for one, and I'm excellent company."
   },
   {
     "category": "adventures",
     "title": "Sunrise somewhere high",
-    "description": "Set an alarm for dawn and climb to the highest point nearby. Bring a flask and someone who won't complain."
+    "description": "Set an alarm for dawn and climb to the highest point nearby. Bring a flask and someone who won't complain.",
+    "teaser": "An excellent excuse to wake up absurdly early."
   },
   {
     "category": "adventures",
     "title": "Tourist in your own city",
-    "description": "Spend a Saturday doing everything a tourist would in your town, including the bus tour and the gift shop."
+    "description": "Spend a Saturday doing everything a tourist would in your town, including the bus tour and the gift shop.",
+    "teaser": "I've lived here for years. Never done this."
   },
   {
     "category": "adventures",
     "title": "Wild swim season",
-    "description": "Find a lake, river or sea spot that's safe to swim in and take your first cold dip. Celebrate with chips."
+    "description": "Find a lake, river or sea spot that's safe to swim in and take your first cold dip. Celebrate with chips.",
+    "teaser": "Cold. Very cold. Worth it, apparently."
   },
   {
     "category": "adventures",
     "title": "Weekend with no plan",
-    "description": "Leave on a Friday with a bag and a budget but no bookings. Let every decision be made on the day."
+    "description": "Leave on a Friday with a bag and a budget but no bookings. Let every decision be made on the day.",
+    "teaser": "Packed a bag. Forgot to plan. Deliberately."
   },
   {
     "category": "adventures",
     "title": "Night bus to the end of the line",
-    "description": "Ride a night bus to its last stop and walk around for twenty minutes before heading back."
+    "description": "Ride a night bus to its last stop and walk around for twenty minutes before heading back.",
+    "teaser": "Where does the night bus actually go?"
   },
   {
     "category": "adventures",
     "title": "Gig of a band you've never heard",
-    "description": "Buy a cheap ticket to a small gig by someone you've never listened to. Arrive for the support act."
+    "description": "Buy a cheap ticket to a small gig by someone you've never listened to. Arrive for the support act.",
+    "teaser": "Never heard of them. Buying a ticket."
   },
   {
     "category": "adventures",
     "title": "Learn to camp properly",
-    "description": "Borrow a tent and spend one night outdoors somewhere you can reach by public transport."
+    "description": "Borrow a tent and spend one night outdoors somewhere you can reach by public transport.",
+    "teaser": "How hard can a tent be?"
   },
   {
     "category": "adventures",
     "title": "A city break on a tiny budget",
-    "description": "Plan a weekend away with a strict budget and treat it like a game: free museums, picnics and long walks."
+    "description": "Plan a weekend away with a strict budget and treat it like a game: free museums, picnics and long walks.",
+    "teaser": "Champagne taste, meal-deal budget."
   },
   {
     "category": "adventures",
     "title": "Say yes for a day",
-    "description": "For one day, say yes to every reasonable invitation or suggestion. Write down where it took you."
+    "description": "For one day, say yes to every reasonable invitation or suggestion. Write down where it took you.",
+    "teaser": "A small act of organised chaos."
   },
   {
     "category": "everyday-magic",
     "title": "A Sunday reset ritual",
-    "description": "Clean one surface, buy flowers, cook something slow and lay out tomorrow's outfit. Make Monday feel kinder."
+    "description": "Clean one surface, buy flowers, cook something slow and lay out tomorrow's outfit. Make Monday feel kinder.",
+    "teaser": "Future Monday me will be so grateful."
   },
   {
     "category": "everyday-magic",
     "title": "Phone-free first hour",
-    "description": "Keep your phone in another room for the first hour of the day for a week. Notice what fills the space."
+    "description": "Keep your phone in another room for the first hour of the day for a week. Notice what fills the space.",
+    "teaser": "What were mornings like before notifications?"
   },
   {
     "category": "everyday-magic",
     "title": "A desk that feels like yours",
-    "description": "Bring one plant, one photo and one object that makes you smile to your workspace, even if it's the kitchen table."
+    "description": "Bring one plant, one photo and one object that makes you smile to your workspace, even if it's the kitchen table.",
+    "teaser": "My desk has no personality. Yet."
   },
   {
     "category": "everyday-magic",
     "title": "Romanticise your commute",
-    "description": "Pick a soundtrack, a good coat and a coffee and treat your journey like the opening scene of a film."
+    "description": "Pick a soundtrack, a good coat and a coffee and treat your journey like the opening scene of a film.",
+    "teaser": "Pretend the bus is in a film."
   },
   {
     "category": "everyday-magic",
     "title": "The good-days jar",
-    "description": "Each time something small goes right, write it on a scrap of paper. Read them all on a bad day."
+    "description": "Each time something small goes right, write it on a scrap of paper. Read them all on a bad day.",
+    "teaser": "Collecting tiny wins in a jar."
   },
   {
     "category": "everyday-magic",
     "title": "Fancy dinner for one",
-    "description": "Cook something properly on a weeknight, light a candle and use the nice plate, even if nobody else sees."
+    "description": "Cook something properly on a weeknight, light a candle and use the nice plate, even if nobody else sees.",
+    "teaser": "Getting the nice plates out. For me."
   },
   {
     "category": "everyday-magic",
     "title": "A new way home",
-    "description": "Take a different route home every day for a week. Notice one thing you've never seen before each time."
+    "description": "Take a different route home every day for a week. Notice one thing you've never seen before each time.",
+    "teaser": "Turning left where I always turn right."
   },
   {
     "category": "everyday-magic",
     "title": "Main character morning",
-    "description": "Wake up twenty minutes early and do one thing purely because it feels lovely: a walk, a pastry, a good song."
+    "description": "Wake up twenty minutes early and do one thing purely because it feels lovely: a walk, a pastry, a good song.",
+    "teaser": "Twenty minutes of being the protagonist."
   },
   {
     "category": "everyday-magic",
     "title": "Seasonal bucket list",
-    "description": "Write ten small things to do before the season ends, like the first ice cream outside or the first fire."
+    "description": "Write ten small things to do before the season ends, like the first ice cream outside or the first fire.",
+    "teaser": "Before the leaves fall, I must..."
   },
   {
     "category": "everyday-magic",
     "title": "Rearrange your room",
-    "description": "Move your furniture around on a Sunday afternoon. It's a cheaper fresh start than moving house."
+    "description": "Move your furniture around on a Sunday afternoon. It's a cheaper fresh start than moving house.",
+    "teaser": "The sofa wants to see the window."
   },
   {
     "category": "everyday-magic",
     "title": "A playlist for every mood",
-    "description": "Build playlists for 'can't focus', 'need to cry' and 'feeling unstoppable', then use them on purpose."
+    "description": "Build playlists for 'can't focus', 'need to cry' and 'feeling unstoppable', then use them on purpose.",
+    "teaser": "Today feels like a 'need to cry' playlist."
   },
   {
     "category": "curiosity",
     "title": "A deep-dive weekend",
-    "description": "Pick one thing you've always wondered about and spend a weekend going down the rabbit hole. Present your findings to a friend."
+    "description": "Pick one thing you've always wondered about and spend a weekend going down the rabbit hole. Present your findings to a friend.",
+    "teaser": "Down the rabbit hole. Naturally."
   },
   {
     "category": "curiosity",
     "title": "Where your clothes come from",
-    "description": "Pick one item you wear often and trace where it was made, by whom and how it got to you."
+    "description": "Pick one item you wear often and trace where it was made, by whom and how it got to you.",
+    "teaser": "My jumper has a passport, apparently."
   },
   {
     "category": "curiosity",
     "title": "Learn a language for a trip",
-    "description": "Learn fifty useful phrases in the language of somewhere you want to go, then book a cheap ticket to use them."
+    "description": "Learn fifty useful phrases in the language of somewhere you want to go, then book a cheap ticket to use them.",
+    "teaser": "Fifty phrases and a confident shrug."
   },
   {
     "category": "curiosity",
     "title": "The history of your street",
-    "description": "Find out who lived in your building or on your street a hundred years ago. Old maps and census records help."
+    "description": "Find out who lived in your building or on your street a hundred years ago. Old maps and census records help.",
+    "teaser": "Who lived in my flat in 1925?"
   },
   {
     "category": "curiosity",
     "title": "How your money works",
-    "description": "Spend an evening understanding one thing you've been avoiding: pensions, interest rates or what your payslip means."
+    "description": "Spend an evening understanding one thing you've been avoiding: pensions, interest rates or what your payslip means.",
+    "teaser": "That pension letter isn't going away."
   },
   {
     "category": "curiosity",
     "title": "Take a free online course",
-    "description": "Finish one short free course in something unrelated to your job, like astronomy, typography or psychology."
+    "description": "Finish one short free course in something unrelated to your job, like astronomy, typography or psychology.",
+    "teaser": "Learning astronomy for absolutely no reason."
   },
   {
     "category": "curiosity",
     "title": "Learn to cook one cuisine",
-    "description": "Pick a cuisine you love eating out and learn five dishes from it properly at home."
+    "description": "Pick a cuisine you love eating out and learn five dishes from it properly at home.",
+    "teaser": "Takeaway, but I made it."
   },
   {
     "category": "curiosity",
     "title": "Read outside your algorithm",
-    "description": "Ask three friends for a book they loved that you'd never pick yourself. Read one this month."
+    "description": "Ask three friends for a book they loved that you'd never pick yourself. Read one this month.",
+    "teaser": "Judging a book by its lover."
   },
   {
     "category": "curiosity",
     "title": "Identify the birds outside",
-    "description": "Use a free app to identify five birds you hear from your window or on your commute."
+    "description": "Use a free app to identify five birds you hear from your window or on your commute.",
+    "teaser": "Who is that bird, and why so loud?"
   },
   {
     "category": "curiosity",
     "title": "Ask your parents the big questions",
-    "description": "Ask an older relative how they met their first love, what scared them at your age and what they'd do differently."
+    "description": "Ask an older relative how they met their first love, what scared them at your age and what they'd do differently.",
+    "teaser": "Mum has stories I've never heard."
   },
   {
     "category": "curiosity",
     "title": "Watch films from your birth year",
-    "description": "Watch the top five films from the year you were born and decide which one best describes you."
+    "description": "Watch the top five films from the year you were born and decide which one best describes you.",
+    "teaser": "What was cinema doing when I arrived?"
   },
   {
     "category": "curiosity",
     "title": "Map your own week",
-    "description": "Track how you actually spend your hours for seven days. See what surprises you."
+    "description": "Track how you actually spend your hours for seven days. See what surprises you.",
+    "teaser": "Where do all the hours go?"
   },
   {
     "category": "what-if",
     "title": "Four-day weeks everywhere",
-    "description": "Imagine everyone got Fridays off. What would cities, friendships and your own Fridays look like?"
+    "description": "Imagine everyone got Fridays off. What would cities, friendships and your own Fridays look like?",
+    "teaser": "Imagine every Friday was secretly Saturday."
   },
   {
     "category": "what-if",
     "title": "Rent paid in skills",
-    "description": "What if you could pay part of your rent by teaching, fixing or cooking? Design how it would work."
+    "description": "What if you could pay part of your rent by teaching, fixing or cooking? Design how it would work.",
+    "teaser": "Could I pay rent in lasagne?"
   },
   {
     "category": "what-if",
     "title": "A social network with no likes",
-    "description": "What if posts disappeared after a day and nobody could see numbers? Sketch what people would share."
+    "description": "What if posts disappeared after a day and nobody could see numbers? Sketch what people would share.",
+    "teaser": "Posting things nobody can count."
   },
   {
     "category": "what-if",
     "title": "Swap lives for a week",
-    "description": "If you could swap routines with any friend for a week, whose would you choose and what would you learn?"
+    "description": "If you could swap routines with any friend for a week, whose would you choose and what would you learn?",
+    "teaser": "Your life, my commute. Just a week."
   },
   {
     "category": "what-if",
     "title": "If you didn't need money",
-    "description": "Write down what you'd do every day if money were not a concern. Then find one small part you could start now."
+    "description": "Write down what you'd do every day if money were not a concern. Then find one small part you could start now.",
+    "teaser": "If money vanished, I'd still..."
   },
   {
     "category": "what-if",
     "title": "A city designed by your generation",
-    "description": "What if 18 to 40 year olds redesigned your town? Pick three changes and draw a map."
+    "description": "What if 18 to 40 year olds redesigned your town? Pick three changes and draw a map.",
+    "teaser": "More benches. Fewer empty shops. Discuss."
   },
   {
     "category": "what-if",
     "title": "Sabbaticals for everyone",
-    "description": "Imagine everyone got three months off every five years. Plan exactly how you'd spend yours."
+    "description": "Imagine everyone got three months off every five years. Plan exactly how you'd spend yours.",
+    "teaser": "Three months off. I've already planned it."
   },
   {
     "category": "what-if",
     "title": "If animals voted",
-    "description": "Imagine the pigeons, foxes and cats in your area could vote. Write the manifesto of each party."
+    "description": "Imagine the pigeons, foxes and cats in your area could vote. Write the manifesto of each party.",
+    "teaser": "The foxes have a manifesto."
   },
   {
     "category": "what-if",
     "title": "Phones only worked at home",
-    "description": "What if mobile data stopped working outside your front door? Describe a day out in this world."
+    "description": "What if mobile data stopped working outside your front door? Describe a day out in this world.",
+    "teaser": "What if the signal stopped at the door?"
   },
   {
     "category": "what-if",
     "title": "A library for everything",
-    "description": "What if you could borrow tools, tents, cameras and ball gowns like library books? List what you'd borrow first."
+    "description": "What if you could borrow tools, tents, cameras and ball gowns like library books? List what you'd borrow first.",
+    "teaser": "Hear me out. A library, but different."
   },
   {
     "category": "what-if",
     "title": "Your job as a video game",
-    "description": "Turn your work or studies into a game: what are the levels, the bosses and the power-ups?"
+    "description": "Turn your work or studies into a game: what are the levels, the bosses and the power-ups?",
+    "teaser": "My boss fight is the Monday meeting."
   },
   {
     "category": "kindness",
     "title": "Voice note a friend",
-    "description": "Send a friend a voice note just to tell them why you're glad they exist. No reason needed."
+    "description": "Send a friend a voice note just to tell them why you're glad they exist. No reason needed.",
+    "teaser": "An unnecessarily elaborate way to say hello."
   },
   {
     "category": "kindness",
     "title": "Pay the coffee forward",
-    "description": "Pay for the next person's drink at your local café and leave before they find out."
+    "description": "Pay for the next person's drink at your local café and leave before they find out.",
+    "teaser": "A mysterious stranger bought your latte."
   },
   {
     "category": "kindness",
     "title": "Review a small business",
-    "description": "Write a glowing, detailed review for a small local place you love. It matters more than you think."
+    "description": "Write a glowing, detailed review for a small local place you love. It matters more than you think.",
+    "teaser": "Five stars and a paragraph of love."
   },
   {
     "category": "kindness",
     "title": "Check on your quiet friend",
-    "description": "Message the friend who hasn't posted or replied in a while. Ask how they really are."
+    "description": "Message the friend who hasn't posted or replied in a while. Ask how they really are.",
+    "teaser": "Haven't heard from them in a while."
   },
   {
     "category": "kindness",
     "title": "Teach someone a skill",
-    "description": "Spend an hour teaching someone something you know: a CV, a recipe, a guitar chord, a budgeting trick."
+    "description": "Spend an hour teaching someone something you know: a CV, a recipe, a guitar chord, a budgeting trick.",
+    "teaser": "I know one thing worth passing on."
   },
   {
     "category": "kindness",
     "title": "Leave a book with a note",
-    "description": "Leave a book you loved on a train or bench with a note inside for whoever finds it."
+    "description": "Leave a book you loved on a train or bench with a note inside for whoever finds it.",
+    "teaser": "A book on a bench, waiting."
   },
   {
     "category": "kindness",
     "title": "Cook for someone going through it",
-    "description": "Drop off a home-cooked meal for a friend who's moving, grieving, job hunting or just exhausted."
+    "description": "Drop off a home-cooked meal for a friend who's moving, grieving, job hunting or just exhausted.",
+    "teaser": "Soup says what words can't."
   },
   {
     "category": "kindness",
     "title": "Give the compliment",
-    "description": "When you think something nice about someone, say it out loud today, to a colleague, a friend or a stranger."
+    "description": "When you think something nice about someone, say it out loud today, to a colleague, a friend or a stranger.",
+    "teaser": "I thought it. Should I say it?"
   },
   {
     "category": "kindness",
     "title": "Mentor someone younger",
-    "description": "Offer half an hour to someone starting out in your field. Share what you wish you'd known."
+    "description": "Offer half an hour to someone starting out in your field. Share what you wish you'd known.",
+    "teaser": "Everything I wish someone had told me."
   },
   {
     "category": "kindness",
     "title": "Donate a skill, not just money",
-    "description": "Offer a charity or community group a few hours of your design, writing, coding or organising skills."
+    "description": "Offer a charity or community group a few hours of your design, writing, coding or organising skills.",
+    "teaser": "Turns out my spreadsheets could help someone."
   },
   {
     "category": "kindness",
     "title": "Thank a former teacher",
-    "description": "Find a teacher, manager or coach who helped you and send them a message saying what they did."
+    "description": "Find a teacher, manager or coach who helped you and send them a message saying what they did.",
+    "teaser": "A thank-you that's a few years late."
   }
 ]
