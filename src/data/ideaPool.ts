@@ -5,6 +5,7 @@ import type { Idea } from './types'
 
 const SEEN_KEY = 'seen-ideas'
 const MAX_SEEN = 400
+const EMPTY_RETRY_MS = 15000
 
 /**
  * Keeps a shuffled supply of approved ideas for the selected categories. Each
@@ -19,15 +20,18 @@ export class IdeaPool {
   private loading: Promise<void> | null = null
   private seen: string[] = load<string[]>(SEEN_KEY, [])
   private claimed = new Map<string, Idea>()
+  private quietUntil = 0
 
   setCategories(categories: CategoryId[]) {
     this.categories = [...categories]
     this.ideas = []
+    this.quietUntil = 0
     return this.refill()
   }
 
   private refill(): Promise<void> {
     if (this.loading) return this.loading
+    if (Date.now() < this.quietUntil) return Promise.resolve()
     const categories = this.categories
     this.loading = (async () => {
       try {
@@ -39,6 +43,8 @@ export class IdeaPool {
           save(SEEN_KEY, this.seen)
           fresh = await repository.getIdeas({ categories, exclude: [...this.seen, ...this.claimed.keys()], limit: 30 })
         }
+        // nothing new to hand out: wait a while before asking again
+        if (fresh.length === 0) this.quietUntil = Date.now() + EMPTY_RETRY_MS
         if (categories === this.categories) this.ideas.push(...fresh.filter((i) => !this.claimed.has(i.id)))
       } catch (err) {
         console.warn('Could not fetch ideas', err)
