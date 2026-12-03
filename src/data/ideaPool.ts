@@ -29,9 +29,9 @@ export class IdeaPool {
     return this.refill()
   }
 
-  private refill(): Promise<void> {
+  private refill(force = false): Promise<void> {
     if (this.loading) return this.loading
-    if (Date.now() < this.quietUntil) return Promise.resolve()
+    if (!force && Date.now() < this.quietUntil) return Promise.resolve()
     const categories = this.categories
     this.loading = (async () => {
       try {
@@ -76,7 +76,7 @@ export class IdeaPool {
 
   /** Returns the next idea, fetching more if needed. */
   async take(): Promise<Idea | null> {
-    if (this.ideas.length === 0) await this.refill()
+    if (this.ideas.length === 0) await this.refill(true)
     const idea = this.ideas.shift() ?? null
     if (idea) this.markSeen(idea.id)
     if (this.ideas.length < 6) void this.refill()
