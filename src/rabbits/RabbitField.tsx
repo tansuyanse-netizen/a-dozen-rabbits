@@ -415,15 +415,16 @@ export const RabbitField = forwardRef<RabbitFieldHandle, Props>(function RabbitF
       if (now > timers.current.assign) {
         timers.current.assign = now + 500
         let reassigned = false
-        for (const r of rabbits.current) {
-          if (r.action === 'caught' || r.leaving) continue
+        const active = rabbits.current.filter((r) => r.action !== 'caught' && !r.leaving)
+        for (const r of active) {
           const idea = ideaOf.current.get(r.key)
-          if (idea && ideasRef.current.matches(idea)) continue
-          if (idea) {
-            hideThought(r.key, now)
-            dropIdea(r.key)
-            reassigned = true
-          }
+          if (!idea || ideasRef.current.matches(idea)) continue
+          hideThought(r.key, now)
+          dropIdea(r.key)
+          reassigned = true
+        }
+        for (const r of active) {
+          if (ideaOf.current.has(r.key)) continue
           const fresh = ideasRef.current.claim()
           if (!fresh) break
           ideaOf.current.set(r.key, fresh)
