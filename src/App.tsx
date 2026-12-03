@@ -142,7 +142,7 @@ function MeadowApp() {
       <header className="hud hud--top">
         <div className="brand">
           <p className="brand__name">A Dozen Rabbits</p>
-          <p className="brand__tagline">Catch an idea. Share a thought. See what grows.</p>
+          <p className="brand__tagline">Ideas are like rabbits. Catch an idea, and it may lead to a dozen more...</p>
         </div>
         <nav className="hud__nav" aria-label="Meadow tools">
           <button type="button" className="tag-button" onClick={() => setFilterOpen(true)}>

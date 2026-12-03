@@ -2,7 +2,7 @@
 
 > “Ideas are like rabbits. You get a couple and learn how to handle them, and pretty soon you have a dozen.” — John Steinbeck
 
-**Catch an idea. Share a thought. See what grows.**
+**Ideas are like rabbits. Catch an idea, and it may lead to a dozen more...**
 
 A hand-painted meadow full of rabbits. Each one carries a folded note with a small idea. Catch a rabbit with the carrot, watch the note unfold, then keep the idea, let it go, or grow a new one from it and release it back into the meadow for someone else.
 
