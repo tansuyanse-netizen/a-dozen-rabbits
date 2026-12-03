@@ -11,7 +11,7 @@ interface Props {
   parent: Idea | null
   defaultCategory: CategoryId | null
   onClose(): void
-  onReleased(status: 'approved' | 'pending'): void
+  onReleased(status: 'approved' | 'pending', idea: { id: string; title: string; teaser: string | null; category: CategoryId }): void
 }
 
 type Done = { status: 'approved' | 'pending'; title: string }
@@ -69,7 +69,7 @@ export function AddRabbitForm({ open, parent, defaultCategory, onClose, onReleas
       save('contributor-name', name.trim())
       const status = result.status === 'approved' ? 'approved' : 'pending'
       setDone({ status, title: title.trim() })
-      onReleased(status)
+      onReleased(status, { id: result.id, title: title.trim(), teaser: teaser.trim() || null, category: category as CategoryId })
     } else if (result.field && ['title', 'description', 'teaser', 'name', 'category'].includes(result.field)) {
       setErrors({ [result.field]: result.message })
     } else {
@@ -88,11 +88,14 @@ export function AddRabbitForm({ open, parent, defaultCategory, onClose, onReleas
             {done.status === 'approved' ? 'Off it hops!' : 'Your rabbit is resting in the burrow'}
           </h2>
           {done.status === 'approved' ? (
-            <p>“{done.title}” is out in the meadow now, waiting for someone to catch it.</p>
+            <p>
+              “{done.title}” is out in the meadow now, waiting for someone to catch it. You can follow it under My rabbits in
+              your notebook.
+            </p>
           ) : (
             <p>
               Thank you. “{done.title}” will hop out into the meadow once a meadow-keeper has had a look at it. That
-              usually doesn't take long.
+              usually doesn't take long. You can follow it under My rabbits in your notebook.
             </p>
           )}
           <button type="button" className="tag-button tag-button--keep" onClick={onClose} autoFocus>

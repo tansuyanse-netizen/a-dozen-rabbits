@@ -77,6 +77,18 @@ export function createSupabaseRepository(url: string, anonKey: string): IdeaRepo
       return data as SubmitResult
     },
 
+    async getReleased(ids) {
+      const valid = ids.filter(isUuid).slice(0, 100)
+      if (!valid.length) return []
+      const { data, error } = await client.rpc('get_released', { p_ids: valid })
+      if (error) throw error
+      return (data as { id: string; status: IdeaStatus; discovery_count: number }[]).map((r) => ({
+        id: r.id,
+        status: r.status,
+        discoveryCount: r.discovery_count,
+      }))
+    },
+
     async reportIdea(id, reason) {
       if (!isUuid(id)) return
       await client.rpc('report_idea', { p_id: id, p_reason: reason || null })

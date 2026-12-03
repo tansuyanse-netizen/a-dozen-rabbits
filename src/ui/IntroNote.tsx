@@ -19,7 +19,7 @@ export function IntroNote({ open, onClose }: { open: boolean; onClose(): void })
         your carrot to read it.
       </p>
       <p>Keep the ones you like, let the others hop away, or grow a new idea from one and release it back into the meadow.</p>
-      <p className="intro__tagline">Catch an idea. Share a thought. See what grows.</p>
+      <p className="intro__tagline">Catch an idea. See what grows.</p>
       <button type="button" className="tag-button tag-button--keep" onClick={onClose} autoFocus>
         Into the meadow
       </button>

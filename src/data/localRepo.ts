@@ -164,6 +164,13 @@ export function createLocalRepository(): IdeaRepository {
       return { ok: true, id: idea.id, status: idea.status }
     },
 
+    async getReleased(ids) {
+      const wanted = new Set(ids)
+      return load<StoredIdea[]>(KEY, [])
+        .filter((i) => wanted.has(i.id))
+        .map((i) => ({ id: i.id, status: i.status, discoveryCount: i.discoveryCount }))
+    },
+
     async reportIdea(id, reason) {
       const entry = { reason: reason.trim() || null, createdAt: new Date().toISOString() }
       if (id.startsWith('seed-')) {
