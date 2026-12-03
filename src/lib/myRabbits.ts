@@ -22,11 +22,10 @@ export function useMyRabbits() {
   const [checked, setChecked] = useState(false)
 
   const update = useCallback((fn: (prev: ReleasedEntry[]) => ReleasedEntry[]) => {
-    setEntries((prev) => {
-      const next = fn(prev)
-      save(KEY, next)
-      return next
-    })
+    // re-read storage so a release from another open tab isn't overwritten
+    const next = fn(load<ReleasedEntry[]>(KEY, []))
+    save(KEY, next)
+    setEntries(next)
   }, [])
 
   const refresh = useCallback(async () => {
