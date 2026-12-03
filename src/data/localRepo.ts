@@ -16,13 +16,14 @@ const KEY = 'local-ideas'
 const LOG_KEY = 'local-submission-log'
 
 function seedIdeas(): StoredIdea[] {
-  return (seed as { title: string; description: string; category: string }[])
+  return (seed as { title: string; description: string; teaser?: string; category: string }[])
     .filter((s) => isCategory(s.category))
     .map((s) => ({
       // keyed by title so saved notebook/report/moderation state never attaches to a rewritten idea
       id: `seed-${s.title.toLowerCase().replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')}`,
       title: s.title,
       description: s.description,
+      teaser: s.teaser ?? null,
       category: s.category as CategoryId,
       contributorName: null,
       createdAt: '2026-12-01T00:00:00.000Z',
@@ -57,6 +58,7 @@ function withParent(idea: StoredIdea, ideas: StoredIdea[]): Idea {
     id: idea.id,
     title: idea.title,
     description: idea.description,
+    teaser: idea.teaser ?? null,
     category: idea.category,
     contributorName: idea.contributorName,
     createdAt: idea.createdAt,
@@ -146,6 +148,7 @@ export function createLocalRepository(): IdeaRepository {
         id: `local-${now.toString(36)}-${Math.random().toString(36).slice(2, 7)}`,
         title: input.title.trim().replace(/\s+/g, ' '),
         description: input.description.trim(),
+        teaser: input.teaser.trim().replace(/\s+/g, ' ') || null,
         category: input.category,
         contributorName: input.contributorName.trim() || null,
         createdAt: new Date(now).toISOString(),

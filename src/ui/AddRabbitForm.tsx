@@ -20,6 +20,7 @@ export function AddRabbitForm({ open, parent, defaultCategory, onClose, onReleas
   const id = useId()
   const [title, setTitle] = useState('')
   const [description, setDescription] = useState('')
+  const [teaser, setTeaser] = useState('')
   const [category, setCategory] = useState<CategoryId | ''>('')
   const [name, setName] = useState(() => load('contributor-name', ''))
   const [honeypot, setHoneypot] = useState('')
@@ -34,6 +35,7 @@ export function AddRabbitForm({ open, parent, defaultCategory, onClose, onReleas
     openedAt.current = Date.now()
     setTitle('')
     setDescription('')
+    setTeaser('')
     setCategory(parent?.category ?? defaultCategory ?? '')
     setErrors({})
     setFormError('')
@@ -43,7 +45,7 @@ export function AddRabbitForm({ open, parent, defaultCategory, onClose, onReleas
 
   const submit = async (e: React.FormEvent) => {
     e.preventDefault()
-    const fieldErrors = validateIdea({ title, description, contributorName: name, category: category as CategoryId })
+    const fieldErrors = validateIdea({ title, description, teaser, contributorName: name, category: category as CategoryId })
     setErrors(fieldErrors)
     setFormError('')
     if (Object.keys(fieldErrors).length) {
@@ -55,6 +57,7 @@ export function AddRabbitForm({ open, parent, defaultCategory, onClose, onReleas
     const result: SubmitResult = await repository.submitIdea({
       title: title.trim(),
       description: description.trim(),
+      teaser: teaser.trim(),
       category: category as CategoryId,
       contributorName: name.trim(),
       parentId: parent?.id ?? null,
@@ -67,7 +70,7 @@ export function AddRabbitForm({ open, parent, defaultCategory, onClose, onReleas
       const status = result.status === 'approved' ? 'approved' : 'pending'
       setDone({ status, title: title.trim() })
       onReleased(status)
-    } else if (result.field && ['title', 'description', 'name', 'category'].includes(result.field)) {
+    } else if (result.field && ['title', 'description', 'teaser', 'name', 'category'].includes(result.field)) {
       setErrors({ [result.field]: result.message })
     } else {
       setFormError(result.message)
@@ -146,6 +149,30 @@ export function AddRabbitForm({ open, parent, defaultCategory, onClose, onReleas
             {errors.description && (
               <p id={`${id}-description-error`} className="field__error">
                 {errors.description}
+              </p>
+            )}
+          </div>
+
+          <div className="field">
+            <label htmlFor={`${id}-teaser`}>
+              What is your rabbit thinking? <span className="field__optional">(optional)</span>
+            </label>
+            <input
+              id={`${id}-teaser`}
+              value={teaser}
+              onChange={(e) => setTeaser(e.target.value)}
+              maxLength={LIMITS.teaser.max}
+              aria-invalid={!!errors.teaser}
+              aria-describedby={describe('teaser', 'hint')}
+              autoComplete="off"
+            />
+            <p id={`${id}-teaser-hint`} className="field__hint">
+              Give your rabbit a little thought that might tempt someone to catch it. {teaser.trim().length}/
+              {LIMITS.teaser.max}
+            </p>
+            {errors.teaser && (
+              <p id={`${id}-teaser-error`} className="field__error">
+                {errors.teaser}
               </p>
             )}
           </div>

@@ -1,3 +1,4 @@
+import { teaserFor } from '../lib/teasers'
 import { useCallback, useEffect, useState } from 'react'
 import { repository } from '../data/repository'
 import type { IdeaStatus, ModeratedIdea } from '../data/types'
@@ -144,6 +145,9 @@ export function AdminPage() {
                   </p>
                   <h2 className="notebook__title">{idea.title}</h2>
                   <p>{idea.description}</p>
+                  <p className="admin__teaser">
+                    Rabbit's thought: {idea.teaser ? `“${idea.teaser}”` : <em>none (uses a category fallback: “{teaserFor(idea)}”)</em>}
+                  </p>
                   <p className="paper__by">
                     {attribution(idea)} · {new Date(idea.createdAt).toLocaleString()}
                   </p>

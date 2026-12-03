@@ -269,7 +269,10 @@ export function step(r: Rabbit, w: World, now: number) {
           setAction(r, 'hidden', now)
           break
         }
-        r.sink = Math.min(1, r.sink + 1 / 30)
+        // with a burrow pose the rabbit dives in head first and fades, otherwise it sinks out of sight
+        const diving = !!r.character.poses.burrow && !w.reducedMotion
+        if (diving) r.pose = 'burrow'
+        r.sink = Math.min(1, r.sink + (diving ? 1 / 50 : 1 / 30))
         if (r.sink >= 1) {
           r.gone = true
           setAction(r, 'hidden', now)

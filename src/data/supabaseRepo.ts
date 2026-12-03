@@ -6,6 +6,7 @@ interface IdeaRow {
   id: string
   title: string
   description: string
+  teaser: string | null
   category: CategoryId
   contributor_name: string | null
   created_at: string
@@ -26,6 +27,7 @@ const toIdea = (r: IdeaRow): Idea => ({
   id: r.id,
   title: r.title,
   description: r.description,
+  teaser: r.teaser ?? null,
   category: r.category,
   contributorName: r.contributor_name,
   createdAt: r.created_at,
@@ -63,6 +65,7 @@ export function createSupabaseRepository(url: string, anonKey: string): IdeaRepo
       const { data, error } = await client.rpc('submit_idea', {
         p_title: idea.title,
         p_description: idea.description,
+        p_teaser: idea.teaser || null,
         p_category: idea.category,
         p_contributor_name: idea.contributorName || null,
         p_parent_id: idea.parentId && isUuid(idea.parentId) ? idea.parentId : null,
@@ -97,7 +100,7 @@ export function createSupabaseRepository(url: string, anonKey: string): IdeaRepo
         let query = client
           .from('ideas')
           .select(
-            'id,title,description,category,contributor_name,created_at,source,parent_id,status,discovery_count,report_count,parent:parent_id(title),idea_reports(reason,created_at,resolved)',
+            'id,title,description,teaser,category,contributor_name,created_at,source,parent_id,status,discovery_count,report_count,parent:parent_id(title),idea_reports(reason,created_at,resolved)',
           )
           .order('created_at', { ascending: false })
           .limit(200)
